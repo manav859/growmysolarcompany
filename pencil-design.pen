@@ -1,0 +1,4389 @@
+{
+  "version": "2.13",
+  "children": [
+    {
+      "type": "frame",
+      "id": "eLu8y",
+      "x": 0,
+      "y": 0,
+      "name": "Button-Primary",
+      "reusable": true,
+      "fill": "$solar-amber",
+      "cornerRadius": "$radius",
+      "effect": [
+        {
+          "type": "shadow",
+          "shadowType": "outer",
+          "color": "#F5A62366",
+          "offset": {
+            "x": 0,
+            "y": 10
+          },
+          "blur": 26,
+          "spread": -6
+        },
+        {
+          "type": "shadow",
+          "shadowType": "outer",
+          "color": "#FFFFFF8C",
+          "offset": {
+            "x": 0,
+            "y": 1.5
+          }
+        }
+      ],
+      "gap": "$space-2",
+      "padding": [
+        18,
+        38
+      ],
+      "justifyContent": "center",
+      "alignItems": "center",
+      "children": [
+        {
+          "type": "text",
+          "id": "ECpzF",
+          "name": "Label",
+          "fill": "$primary-navy",
+          "content": "Button",
+          "fontFamily": "$font-primary",
+          "fontSize": 16,
+          "fontWeight": "800"
+        }
+      ]
+    },
+    {
+      "type": "frame",
+      "id": "rFS07",
+      "x": 240,
+      "y": 0,
+      "name": "Button-Secondary",
+      "reusable": true,
+      "fill": "$white",
+      "cornerRadius": "$radius",
+      "stroke": "$primary-navy",
+      "strokeWidth": 2,
+      "strokeAlignment": "inner",
+      "effect": {
+        "type": "shadow",
+        "shadowType": "outer",
+        "color": "#0F2F5226",
+        "offset": {
+          "x": 0,
+          "y": 6
+        },
+        "blur": 16,
+        "spread": -4
+      },
+      "gap": "$space-2",
+      "padding": [
+        18,
+        38
+      ],
+      "justifyContent": "center",
+      "alignItems": "center",
+      "children": [
+        {
+          "type": "text",
+          "id": "dVDWX",
+          "name": "Label",
+          "fill": "$primary-navy",
+          "content": "Button",
+          "fontFamily": "$font-primary",
+          "fontSize": 16,
+          "fontWeight": "800"
+        }
+      ]
+    },
+    {
+      "type": "frame",
+      "id": "lDXI1",
+      "x": 480,
+      "y": 0,
+      "name": "Button-Green",
+      "reusable": true,
+      "fill": "$growth-green",
+      "cornerRadius": "$radius",
+      "effect": [
+        {
+          "type": "shadow",
+          "shadowType": "outer",
+          "color": "#5BB43066",
+          "offset": {
+            "x": 0,
+            "y": 10
+          },
+          "blur": 26,
+          "spread": -6
+        },
+        {
+          "type": "shadow",
+          "shadowType": "outer",
+          "color": "#FFFFFF66",
+          "offset": {
+            "x": 0,
+            "y": 1.5
+          }
+        }
+      ],
+      "gap": "$space-2",
+      "padding": [
+        18,
+        38
+      ],
+      "justifyContent": "center",
+      "alignItems": "center",
+      "children": [
+        {
+          "type": "text",
+          "id": "nKAit",
+          "name": "Label",
+          "fill": "$white",
+          "content": "Button",
+          "fontFamily": "$font-primary",
+          "fontSize": 16,
+          "fontWeight": "800"
+        }
+      ]
+    },
+    {
+      "type": "frame",
+      "id": "peEpP",
+      "x": 0,
+      "y": 132,
+      "name": "ServiceCard",
+      "reusable": true,
+      "width": 380,
+      "fill": "$white",
+      "cornerRadius": "$radius",
+      "effect": [
+        {
+          "type": "shadow",
+          "shadowType": "outer",
+          "color": "#0F2F5217",
+          "offset": {
+            "x": 0,
+            "y": 2
+          },
+          "blur": 6
+        },
+        {
+          "type": "shadow",
+          "shadowType": "outer",
+          "color": "#0F2F5238",
+          "offset": {
+            "x": 0,
+            "y": 22
+          },
+          "blur": 48,
+          "spread": -14
+        },
+        {
+          "type": "shadow",
+          "shadowType": "outer",
+          "color": "#FFFFFFD9",
+          "offset": {
+            "x": 0,
+            "y": 1
+          }
+        }
+      ],
+      "layout": "vertical",
+      "gap": "$space-3",
+      "padding": "$space-5",
+      "children": [
+        {
+          "type": "rectangle",
+          "cornerRadius": 2,
+          "id": "hEkul",
+          "name": "Accent Line",
+          "fill": "$solar-amber",
+          "width": 44,
+          "height": 4
+        },
+        {
+          "type": "frame",
+          "id": "grQbz",
+          "name": "Icon Wrap",
+          "width": 60,
+          "height": 60,
+          "fill": "#F5A62321",
+          "cornerRadius": "$radius-pill",
+          "justifyContent": "center",
+          "alignItems": "center",
+          "children": [
+            {
+              "type": "icon",
+              "id": "OtxmS",
+              "name": "Icon",
+              "width": 28,
+              "height": 28,
+              "icon": "sun",
+              "library": "lucide",
+              "fill": "$solar-amber"
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "id": "Hnm1v",
+          "name": "Title",
+          "fill": "$ink",
+          "textGrowth": "fixed-width",
+          "width": "fill_container",
+          "content": "Service Title",
+          "lineHeight": "$lh-heading",
+          "fontFamily": "$font-primary",
+          "fontSize": "$fs-h3",
+          "fontWeight": "600"
+        },
+        {
+          "type": "text",
+          "id": "idgDD",
+          "name": "Description",
+          "fill": "$ink-muted",
+          "textGrowth": "fixed-width",
+          "width": "fill_container",
+          "content": "A short one or two line description of the solar marketing service offered here.",
+          "lineHeight": "$lh-body",
+          "fontFamily": "$font-body",
+          "fontSize": "$fs-body",
+          "fontWeight": "normal"
+        }
+      ]
+    },
+    {
+      "type": "frame",
+      "id": "e6vJs",
+      "x": 420,
+      "y": 132,
+      "name": "StatCard",
+      "reusable": true,
+      "width": 280,
+      "fill": "$white",
+      "cornerRadius": "$radius",
+      "effect": [
+        {
+          "type": "shadow",
+          "shadowType": "outer",
+          "color": "#0F2F5217",
+          "offset": {
+            "x": 0,
+            "y": 2
+          },
+          "blur": 6
+        },
+        {
+          "type": "shadow",
+          "shadowType": "outer",
+          "color": "#0F2F5238",
+          "offset": {
+            "x": 0,
+            "y": 22
+          },
+          "blur": 48,
+          "spread": -14
+        },
+        {
+          "type": "shadow",
+          "shadowType": "outer",
+          "color": "#FFFFFFD9",
+          "offset": {
+            "x": 0,
+            "y": 1
+          }
+        }
+      ],
+      "layout": "vertical",
+      "gap": "$space-2",
+      "padding": "$space-5",
+      "children": [
+        {
+          "type": "text",
+          "id": "B2ts2G",
+          "name": "Number",
+          "fill": "$primary-navy",
+          "content": "250+",
+          "lineHeight": "$lh-heading",
+          "fontFamily": "$font-primary",
+          "fontSize": "$fs-h1",
+          "fontWeight": "800",
+          "letterSpacing": -1
+        },
+        {
+          "type": "rectangle",
+          "cornerRadius": 2,
+          "id": "fTMRH",
+          "name": "Accent Line",
+          "fill": "$solar-amber",
+          "width": 48,
+          "height": 4
+        },
+        {
+          "type": "text",
+          "id": "Rq5rd",
+          "name": "Label",
+          "fill": "$ink-muted",
+          "textGrowth": "fixed-width",
+          "width": "fill_container",
+          "content": "SOLAR CLIENTS SERVED",
+          "fontFamily": "$font-primary",
+          "fontSize": "$fs-small",
+          "fontWeight": "600",
+          "letterSpacing": 1.5
+        }
+      ]
+    },
+    {
+      "type": "frame",
+      "id": "HyQ0q",
+      "x": 720,
+      "y": 132,
+      "name": "FAQItem",
+      "reusable": true,
+      "width": 460,
+      "stroke": "$border-subtle",
+      "strokeWidth": {
+        "bottom": 1
+      },
+      "strokeAlignment": "inner",
+      "layout": "vertical",
+      "gap": "$space-3",
+      "padding": [
+        24,
+        0
+      ],
+      "children": [
+        {
+          "type": "frame",
+          "id": "KDWGM",
+          "name": "Question Row",
+          "width": "fill_container",
+          "gap": "$space-3",
+          "justifyContent": "space_between",
+          "alignItems": "center",
+          "children": [
+            {
+              "type": "text",
+              "id": "Ho57a",
+              "name": "Question",
+              "fill": "$ink",
+              "textGrowth": "fixed-width",
+              "width": "fill_container",
+              "content": "How do you generate exclusive solar leads?",
+              "fontFamily": "$font-primary",
+              "fontSize": 18,
+              "fontWeight": "600"
+            },
+            {
+              "type": "frame",
+              "id": "yjvFG",
+              "name": "Toggle",
+              "width": 28,
+              "height": 28,
+              "fill": "$navy-soft",
+              "cornerRadius": "$radius",
+              "justifyContent": "center",
+              "alignItems": "center",
+              "children": [
+                {
+                  "type": "icon",
+                  "id": "xshML",
+                  "name": "Icon",
+                  "width": 18,
+                  "height": 18,
+                  "icon": "chevron-down",
+                  "library": "lucide",
+                  "fill": "$primary-navy"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "id": "n5prI",
+          "name": "Answer",
+          "fill": "$ink-muted",
+          "textGrowth": "fixed-width",
+          "width": "fill_container",
+          "content": "We build solar-only campaigns that drive intent-based traffic and route every lead exclusively to your business — never shared or resold.",
+          "lineHeight": "$lh-body",
+          "fontFamily": "$font-body",
+          "fontSize": "$fs-body",
+          "fontWeight": "normal"
+        }
+      ]
+    },
+    {
+      "type": "frame",
+      "id": "mUVg7",
+      "x": 0,
+      "y": 491,
+      "name": "BlogCard",
+      "reusable": true,
+      "clip": true,
+      "width": 380,
+      "fill": "$white",
+      "cornerRadius": "$radius",
+      "effect": [
+        {
+          "type": "shadow",
+          "shadowType": "outer",
+          "color": "#0F2F5217",
+          "offset": {
+            "x": 0,
+            "y": 2
+          },
+          "blur": 6
+        },
+        {
+          "type": "shadow",
+          "shadowType": "outer",
+          "color": "#0F2F5238",
+          "offset": {
+            "x": 0,
+            "y": 22
+          },
+          "blur": 48,
+          "spread": -14
+        },
+        {
+          "type": "shadow",
+          "shadowType": "outer",
+          "color": "#FFFFFFD9",
+          "offset": {
+            "x": 0,
+            "y": 1
+          }
+        }
+      ],
+      "layout": "vertical",
+      "children": [
+        {
+          "type": "rectangle",
+          "id": "P0DdKW",
+          "name": "Thumbnail",
+          "metadata": {
+            "type": "unsplash",
+            "username": "shanjir",
+            "link": "https://unsplash.com/@shanjir",
+            "author": "Shanjir H | Photo4life AU"
+          },
+          "fill": {
+            "type": "image",
+            "enabled": true,
+            "url": "https://images.unsplash.com/photo-1772326281137-b617cbf77c5f?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w4NDM0ODN8MHwxfHJhbmRvbXx8fHx8fHx8fDE3ODEzNzcxOTV8&ixlib=rb-4.1.0&q=80&w=1080",
+            "mode": "fill"
+          },
+          "width": "fill_container",
+          "height": 200
+        },
+        {
+          "type": "frame",
+          "id": "eJEVL",
+          "name": "Body",
+          "width": "fill_container",
+          "layout": "vertical",
+          "gap": "$space-3",
+          "padding": "$space-4",
+          "children": [
+            {
+              "type": "frame",
+              "id": "XK16j",
+              "name": "Tag Row",
+              "children": [
+                {
+                  "type": "frame",
+                  "id": "bIzrA",
+                  "name": "Category Tag",
+                  "fill": "$navy-soft",
+                  "cornerRadius": "$radius-pill",
+                  "padding": [
+                    5,
+                    12
+                  ],
+                  "children": [
+                    {
+                      "type": "text",
+                      "id": "rAtJt",
+                      "name": "Tag Label",
+                      "fill": "$primary-navy",
+                      "content": "LEAD GENERATION",
+                      "fontFamily": "$font-primary",
+                      "fontSize": 12,
+                      "fontWeight": "600",
+                      "letterSpacing": 1
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "type": "text",
+              "id": "FuMu5",
+              "name": "Title",
+              "fill": "$ink",
+              "textGrowth": "fixed-width",
+              "width": "fill_container",
+              "content": "5 Ways Solar Installers Can Win More Local Leads",
+              "lineHeight": 1.25,
+              "fontFamily": "$font-primary",
+              "fontSize": 20,
+              "fontWeight": "600"
+            },
+            {
+              "type": "text",
+              "id": "gCFLn",
+              "name": "Excerpt",
+              "fill": "$ink-muted",
+              "textGrowth": "fixed-width",
+              "width": "fill_container",
+              "content": "Practical, solar-specific tactics to capture homeowners actively searching for panel installation.",
+              "lineHeight": "$lh-body",
+              "fontFamily": "$font-body",
+              "fontSize": 15,
+              "fontWeight": "normal"
+            },
+            {
+              "type": "frame",
+              "id": "bS8K2",
+              "name": "Meta Row",
+              "width": "fill_container",
+              "padding": [
+                8,
+                0,
+                0,
+                0
+              ],
+              "justifyContent": "space_between",
+              "alignItems": "center",
+              "children": [
+                {
+                  "type": "frame",
+                  "id": "mea7H",
+                  "name": "Read Time",
+                  "gap": "$space-1",
+                  "alignItems": "center",
+                  "children": [
+                    {
+                      "type": "icon",
+                      "id": "AEFwF",
+                      "name": "Clock",
+                      "width": 15,
+                      "height": 15,
+                      "icon": "schedule",
+                      "library": "Material Symbols Rounded",
+                      "weight": 400,
+                      "fill": "$ink-muted"
+                    },
+                    {
+                      "type": "text",
+                      "id": "V41YX",
+                      "name": "Read Time Label",
+                      "fill": "$ink-muted",
+                      "content": "5 min read",
+                      "fontFamily": "$font-body",
+                      "fontSize": 13,
+                      "fontWeight": "normal"
+                    }
+                  ]
+                },
+                {
+                  "type": "frame",
+                  "id": "unDwC",
+                  "name": "Read More",
+                  "gap": "$space-1",
+                  "alignItems": "center",
+                  "children": [
+                    {
+                      "type": "text",
+                      "id": "Ok1hb",
+                      "name": "Read More Label",
+                      "fill": "$primary-navy",
+                      "content": "Read More",
+                      "fontFamily": "$font-primary",
+                      "fontSize": 14,
+                      "fontWeight": "600"
+                    },
+                    {
+                      "type": "icon",
+                      "id": "sh29V",
+                      "name": "Arrow",
+                      "width": 16,
+                      "height": 16,
+                      "icon": "arrow-right",
+                      "library": "lucide",
+                      "fill": "$primary-navy"
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "type": "frame",
+      "id": "lWgMt",
+      "x": 0,
+      "y": 1080,
+      "name": "Header",
+      "reusable": true,
+      "width": 1440,
+      "fill": "$white",
+      "effect": {
+        "type": "shadow",
+        "shadowType": "outer",
+        "color": "#1B4D8914",
+        "offset": {
+          "x": 0,
+          "y": 2
+        },
+        "blur": 16
+      },
+      "layout": "vertical",
+      "children": [
+        {
+          "type": "rectangle",
+          "id": "dChrk",
+          "name": "Accent Line",
+          "fill": "$solar-amber",
+          "width": "fill_container",
+          "height": 3
+        },
+        {
+          "type": "frame",
+          "id": "EvXLU",
+          "name": "Bar",
+          "width": "fill_container",
+          "padding": [
+            20,
+            64
+          ],
+          "justifyContent": "space_between",
+          "alignItems": "center",
+          "children": [
+            {
+              "type": "frame",
+              "id": "Fokfo",
+              "name": "Logo",
+              "gap": "$space-2",
+              "alignItems": "center",
+              "children": [
+                {
+                  "type": "frame",
+                  "id": "aTPHg",
+                  "name": "Logo Mark",
+                  "width": 40,
+                  "height": 40,
+                  "fill": "$primary-navy",
+                  "cornerRadius": "$radius",
+                  "justifyContent": "center",
+                  "alignItems": "center",
+                  "children": [
+                    {
+                      "type": "icon",
+                      "id": "ReFVN",
+                      "name": "Sun",
+                      "width": 24,
+                      "height": 24,
+                      "icon": "sun",
+                      "library": "lucide",
+                      "fill": "$solar-amber"
+                    }
+                  ]
+                },
+                {
+                  "type": "text",
+                  "id": "QIgf4",
+                  "name": "Wordmark",
+                  "fill": "$primary-navy",
+                  "content": "Grow My Solar Company",
+                  "fontFamily": "$font-primary",
+                  "fontSize": 20,
+                  "fontWeight": "700"
+                }
+              ]
+            },
+            {
+              "type": "frame",
+              "id": "F96u6",
+              "name": "Nav",
+              "gap": "$space-5",
+              "alignItems": "center",
+              "children": [
+                {
+                  "type": "text",
+                  "id": "oRUKm",
+                  "name": "Home",
+                  "fill": "$primary-navy",
+                  "content": "Home",
+                  "fontFamily": "$font-primary",
+                  "fontSize": 15,
+                  "fontWeight": "600"
+                },
+                {
+                  "type": "text",
+                  "id": "Cu03m",
+                  "name": "About",
+                  "fill": "$ink-muted",
+                  "content": "About",
+                  "fontFamily": "$font-primary",
+                  "fontSize": 15,
+                  "fontWeight": "500"
+                },
+                {
+                  "type": "text",
+                  "id": "yTDWT",
+                  "name": "Services",
+                  "fill": "$ink-muted",
+                  "content": "Services",
+                  "fontFamily": "$font-primary",
+                  "fontSize": 15,
+                  "fontWeight": "500"
+                },
+                {
+                  "type": "text",
+                  "id": "SRPSz",
+                  "name": "Blog",
+                  "fill": "$ink-muted",
+                  "content": "Blog",
+                  "fontFamily": "$font-primary",
+                  "fontSize": 15,
+                  "fontWeight": "500"
+                },
+                {
+                  "type": "text",
+                  "id": "HI859",
+                  "name": "Contact",
+                  "fill": "$ink-muted",
+                  "content": "Contact",
+                  "fontFamily": "$font-primary",
+                  "fontSize": 15,
+                  "fontWeight": "500"
+                }
+              ]
+            },
+            {
+              "id": "d0ZWlt",
+              "type": "ref",
+              "ref": "eLu8y",
+              "name": "Audit Button",
+              "descendants": {
+                "ECpzF": {
+                  "content": "Get Your Free Solar Marketing Audit"
+                }
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "type": "frame",
+      "id": "Trxds",
+      "x": 0,
+      "y": 1295,
+      "name": "CTABand",
+      "reusable": true,
+      "clip": true,
+      "width": 1440,
+      "fill": "$primary-navy",
+      "padding": [
+        72,
+        64
+      ],
+      "justifyContent": "center",
+      "alignItems": "center",
+      "children": [
+        {
+          "type": "ellipse",
+          "id": "a8A4z",
+          "layoutPosition": "absolute",
+          "x": 1040,
+          "y": -180,
+          "name": "Sun Ring",
+          "fill": {
+            "type": "gradient",
+            "gradientType": "radial",
+            "enabled": true,
+            "rotation": 0,
+            "size": {
+              "width": 1,
+              "height": 1
+            },
+            "colors": [
+              {
+                "color": "#F5A62366",
+                "position": 0
+              },
+              {
+                "color": "#F5A6231A",
+                "position": 0.55
+              },
+              {
+                "color": "#F5A62300",
+                "position": 1
+              }
+            ]
+          },
+          "width": 560,
+          "height": 560
+        },
+        {
+          "type": "ellipse",
+          "id": "VTRwd",
+          "layoutPosition": "absolute",
+          "x": 1240,
+          "y": 120,
+          "name": "Sun Dot",
+          "fill": "#F5A62321",
+          "width": 180,
+          "height": 180
+        },
+        {
+          "type": "frame",
+          "id": "QCVNu",
+          "name": "Content",
+          "width": 820,
+          "layout": "vertical",
+          "gap": "$space-4",
+          "alignItems": "center",
+          "children": [
+            {
+              "type": "rectangle",
+              "cornerRadius": 2,
+              "id": "U3fQVu",
+              "name": "Accent Line",
+              "fill": "$solar-amber",
+              "width": 48,
+              "height": 4
+            },
+            {
+              "type": "text",
+              "id": "nDCpw",
+              "name": "Heading",
+              "fill": "$white",
+              "textGrowth": "fixed-width",
+              "width": "fill_container",
+              "content": "Ready to grow your solar business?",
+              "lineHeight": "$lh-heading",
+              "textAlign": "center",
+              "fontFamily": "$font-primary",
+              "fontSize": "$fs-h2",
+              "fontWeight": "800"
+            },
+            {
+              "type": "text",
+              "id": "uj47b",
+              "name": "Subtext",
+              "fill": "#FFFFFFCC",
+              "textGrowth": "fixed-width",
+              "width": "fill_container",
+              "content": "Get a free, solar-only marketing audit and a clear plan to generate exclusive, high-intent leads.",
+              "lineHeight": "$lh-body",
+              "textAlign": "center",
+              "fontFamily": "$font-body",
+              "fontSize": "$fs-body",
+              "fontWeight": "normal"
+            },
+            {
+              "type": "frame",
+              "id": "p9KsV5",
+              "name": "Button Wrap",
+              "padding": [
+                8,
+                0,
+                0,
+                0
+              ],
+              "children": [
+                {
+                  "id": "ztrgC",
+                  "type": "ref",
+                  "ref": "eLu8y",
+                  "name": "CTA Button",
+                  "descendants": {
+                    "ECpzF": {
+                      "content": "Get Your Free Audit"
+                    }
+                  }
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "type": "frame",
+      "id": "Mvxiu",
+      "x": 0,
+      "y": 1766,
+      "name": "Footer",
+      "reusable": true,
+      "clip": true,
+      "width": 1440,
+      "fill": "$primary-navy",
+      "layout": "vertical",
+      "children": [
+        {
+          "type": "rectangle",
+          "id": "oqg6c",
+          "name": "Accent Line",
+          "fill": "$solar-amber",
+          "width": "fill_container",
+          "height": 3
+        },
+        {
+          "type": "frame",
+          "id": "RodFI",
+          "name": "Main",
+          "width": "fill_container",
+          "gap": "$space-6",
+          "padding": 64,
+          "justifyContent": "space_between",
+          "children": [
+            {
+              "type": "frame",
+              "id": "BQWim",
+              "name": "Brand",
+              "width": 360,
+              "layout": "vertical",
+              "gap": "$space-4",
+              "children": [
+                {
+                  "type": "frame",
+                  "id": "rIFkx",
+                  "name": "Logo",
+                  "gap": "$space-2",
+                  "alignItems": "center",
+                  "children": [
+                    {
+                      "type": "frame",
+                      "id": "lgYEv",
+                      "name": "Logo Mark",
+                      "width": 40,
+                      "height": 40,
+                      "fill": "$solar-amber",
+                      "cornerRadius": "$radius",
+                      "justifyContent": "center",
+                      "alignItems": "center",
+                      "children": [
+                        {
+                          "type": "icon",
+                          "id": "OLH2t",
+                          "name": "Sun",
+                          "width": 24,
+                          "height": 24,
+                          "icon": "sun",
+                          "library": "lucide",
+                          "fill": "$primary-navy"
+                        }
+                      ]
+                    },
+                    {
+                      "type": "text",
+                      "id": "u42LnI",
+                      "name": "Wordmark",
+                      "fill": "$white",
+                      "content": "Grow My Solar Company",
+                      "fontFamily": "$font-primary",
+                      "fontSize": 20,
+                      "fontWeight": "700"
+                    }
+                  ]
+                },
+                {
+                  "type": "text",
+                  "id": "wBcDN",
+                  "name": "Tagline",
+                  "fill": "#FFFFFFCC",
+                  "textGrowth": "fixed-width",
+                  "width": "fill_container",
+                  "content": "Solar-only marketing that generates exclusive leads.",
+                  "lineHeight": "$lh-body",
+                  "fontFamily": "$font-body",
+                  "fontSize": "$fs-body",
+                  "fontWeight": "normal"
+                },
+                {
+                  "type": "text",
+                  "id": "mxqIX",
+                  "name": "Regions",
+                  "fill": "$solar-amber",
+                  "textGrowth": "fixed-width",
+                  "width": "fill_container",
+                  "content": "Serving solar businesses across the US and India",
+                  "fontFamily": "$font-primary",
+                  "fontSize": 13,
+                  "fontWeight": "500",
+                  "letterSpacing": 0.5
+                },
+                {
+                  "type": "frame",
+                  "id": "sMNfA",
+                  "name": "Social",
+                  "gap": "$space-2",
+                  "padding": [
+                    8,
+                    0,
+                    0,
+                    0
+                  ],
+                  "children": [
+                    {
+                      "type": "frame",
+                      "id": "xr5Nn",
+                      "name": "facebook",
+                      "width": 38,
+                      "height": 38,
+                      "fill": "#FFFFFF14",
+                      "cornerRadius": "$radius-pill",
+                      "justifyContent": "center",
+                      "alignItems": "center",
+                      "children": [
+                        {
+                          "type": "icon",
+                          "id": "PEC2N",
+                          "name": "Icon",
+                          "width": 18,
+                          "height": 18,
+                          "icon": "facebook",
+                          "library": "lucide",
+                          "fill": "$white"
+                        }
+                      ]
+                    },
+                    {
+                      "type": "frame",
+                      "id": "qeTDH",
+                      "name": "instagram",
+                      "width": 38,
+                      "height": 38,
+                      "fill": "#FFFFFF14",
+                      "cornerRadius": "$radius-pill",
+                      "justifyContent": "center",
+                      "alignItems": "center",
+                      "children": [
+                        {
+                          "type": "icon",
+                          "id": "ul6Gc",
+                          "name": "Icon",
+                          "width": 18,
+                          "height": 18,
+                          "icon": "instagram",
+                          "library": "lucide",
+                          "fill": "$white"
+                        }
+                      ]
+                    },
+                    {
+                      "type": "frame",
+                      "id": "uSyOp",
+                      "name": "linkedin",
+                      "width": 38,
+                      "height": 38,
+                      "fill": "#FFFFFF14",
+                      "cornerRadius": "$radius-pill",
+                      "justifyContent": "center",
+                      "alignItems": "center",
+                      "children": [
+                        {
+                          "type": "icon",
+                          "id": "FlWVy",
+                          "name": "Icon",
+                          "width": 18,
+                          "height": 18,
+                          "icon": "linkedin",
+                          "library": "lucide",
+                          "fill": "$white"
+                        }
+                      ]
+                    },
+                    {
+                      "type": "frame",
+                      "id": "BZ7DR",
+                      "name": "youtube",
+                      "width": 38,
+                      "height": 38,
+                      "fill": "#FFFFFF14",
+                      "cornerRadius": "$radius-pill",
+                      "justifyContent": "center",
+                      "alignItems": "center",
+                      "children": [
+                        {
+                          "type": "icon",
+                          "id": "YeXl0",
+                          "name": "Icon",
+                          "width": 18,
+                          "height": 18,
+                          "icon": "youtube",
+                          "library": "lucide",
+                          "fill": "$white"
+                        }
+                      ]
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "type": "frame",
+              "id": "XOPa3",
+              "name": "COMPANY",
+              "layout": "vertical",
+              "gap": "$space-3",
+              "children": [
+                {
+                  "type": "text",
+                  "id": "WCgI1",
+                  "name": "Heading",
+                  "fill": "$white",
+                  "content": "COMPANY",
+                  "fontFamily": "$font-primary",
+                  "fontSize": 14,
+                  "fontWeight": "600",
+                  "letterSpacing": 1
+                },
+                {
+                  "type": "text",
+                  "id": "yqXg4",
+                  "name": "Home",
+                  "fill": "#FFFFFFB3",
+                  "content": "Home",
+                  "fontFamily": "$font-body",
+                  "fontSize": 15,
+                  "fontWeight": "normal"
+                },
+                {
+                  "type": "text",
+                  "id": "T64DmZ",
+                  "name": "About",
+                  "fill": "#FFFFFFB3",
+                  "content": "About",
+                  "fontFamily": "$font-body",
+                  "fontSize": 15,
+                  "fontWeight": "normal"
+                },
+                {
+                  "type": "text",
+                  "id": "i1DI1o",
+                  "name": "Services",
+                  "fill": "#FFFFFFB3",
+                  "content": "Services",
+                  "fontFamily": "$font-body",
+                  "fontSize": 15,
+                  "fontWeight": "normal"
+                },
+                {
+                  "type": "text",
+                  "id": "rVTNx",
+                  "name": "Blog",
+                  "fill": "#FFFFFFB3",
+                  "content": "Blog",
+                  "fontFamily": "$font-body",
+                  "fontSize": 15,
+                  "fontWeight": "normal"
+                },
+                {
+                  "type": "text",
+                  "id": "rqZKP",
+                  "name": "Contact",
+                  "fill": "#FFFFFFB3",
+                  "content": "Contact",
+                  "fontFamily": "$font-body",
+                  "fontSize": 15,
+                  "fontWeight": "normal"
+                }
+              ]
+            },
+            {
+              "type": "frame",
+              "id": "U6HNU",
+              "name": "SERVICES",
+              "layout": "vertical",
+              "gap": "$space-3",
+              "children": [
+                {
+                  "type": "text",
+                  "id": "zvMuD",
+                  "name": "Heading",
+                  "fill": "$white",
+                  "content": "SERVICES",
+                  "fontFamily": "$font-primary",
+                  "fontSize": 14,
+                  "fontWeight": "600",
+                  "letterSpacing": 1
+                },
+                {
+                  "type": "text",
+                  "id": "VLVoV",
+                  "name": "SEO for Solar",
+                  "fill": "#FFFFFFB3",
+                  "content": "SEO for Solar",
+                  "fontFamily": "$font-body",
+                  "fontSize": 15,
+                  "fontWeight": "normal"
+                },
+                {
+                  "type": "text",
+                  "id": "poFEc",
+                  "name": "Paid Ads (PPC)",
+                  "fill": "#FFFFFFB3",
+                  "content": "Paid Ads (PPC)",
+                  "fontFamily": "$font-body",
+                  "fontSize": 15,
+                  "fontWeight": "normal"
+                },
+                {
+                  "type": "text",
+                  "id": "e1Jda",
+                  "name": "Website Design",
+                  "fill": "#FFFFFFB3",
+                  "content": "Website Design",
+                  "fontFamily": "$font-body",
+                  "fontSize": 15,
+                  "fontWeight": "normal"
+                },
+                {
+                  "type": "text",
+                  "id": "HZ5bm",
+                  "name": "Lead Generation",
+                  "fill": "#FFFFFFB3",
+                  "content": "Lead Generation",
+                  "fontFamily": "$font-body",
+                  "fontSize": 15,
+                  "fontWeight": "normal"
+                },
+                {
+                  "type": "text",
+                  "id": "SMY25",
+                  "name": "Content Marketing",
+                  "fill": "#FFFFFFB3",
+                  "content": "Content Marketing",
+                  "fontFamily": "$font-body",
+                  "fontSize": 15,
+                  "fontWeight": "normal"
+                }
+              ]
+            },
+            {
+              "type": "frame",
+              "id": "kM8es",
+              "name": "CONTACT",
+              "layout": "vertical",
+              "gap": "$space-3",
+              "children": [
+                {
+                  "type": "text",
+                  "id": "u8O8PY",
+                  "name": "Heading",
+                  "fill": "$white",
+                  "content": "CONTACT",
+                  "fontFamily": "$font-primary",
+                  "fontSize": 14,
+                  "fontWeight": "600",
+                  "letterSpacing": 1
+                },
+                {
+                  "type": "text",
+                  "id": "mooLQ",
+                  "name": "hello@growmysolarcompany.com",
+                  "fill": "#FFFFFFB3",
+                  "content": "hello@growmysolarcompany.com",
+                  "fontFamily": "$font-body",
+                  "fontSize": 15,
+                  "fontWeight": "normal"
+                },
+                {
+                  "type": "text",
+                  "id": "OwYzZ",
+                  "name": "+1 (555) 000-0000",
+                  "fill": "#FFFFFFB3",
+                  "content": "+1 (555) 000-0000",
+                  "fontFamily": "$font-body",
+                  "fontSize": 15,
+                  "fontWeight": "normal"
+                },
+                {
+                  "type": "text",
+                  "id": "eFJRf",
+                  "name": "United States · India",
+                  "fill": "#FFFFFFB3",
+                  "content": "United States · India",
+                  "fontFamily": "$font-body",
+                  "fontSize": 15,
+                  "fontWeight": "normal"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "rectangle",
+          "id": "ZvqQo",
+          "name": "Divider",
+          "fill": "#FFFFFF1F",
+          "width": "fill_container",
+          "height": 1
+        },
+        {
+          "type": "frame",
+          "id": "j88Rd",
+          "name": "Bottom Bar",
+          "width": "fill_container",
+          "padding": [
+            20,
+            64
+          ],
+          "justifyContent": "space_between",
+          "alignItems": "center",
+          "children": [
+            {
+              "type": "text",
+              "id": "XpnqA",
+              "name": "Copyright",
+              "fill": "#FFFFFF99",
+              "content": "© 2026 Grow My Solar Company. All rights reserved.",
+              "fontFamily": "$font-body",
+              "fontSize": 13,
+              "fontWeight": "normal"
+            },
+            {
+              "type": "frame",
+              "id": "yx0na",
+              "name": "Legal",
+              "gap": "$space-4",
+              "alignItems": "center",
+              "children": [
+                {
+                  "type": "text",
+                  "id": "Hfshw",
+                  "name": "Privacy Policy",
+                  "fill": "#FFFFFF99",
+                  "content": "Privacy Policy",
+                  "fontFamily": "$font-body",
+                  "fontSize": 13,
+                  "fontWeight": "normal"
+                },
+                {
+                  "type": "text",
+                  "id": "QmjJb",
+                  "name": "Terms of Service",
+                  "fill": "#FFFFFF99",
+                  "content": "Terms of Service",
+                  "fontFamily": "$font-body",
+                  "fontSize": 13,
+                  "fontWeight": "normal"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "type": "frame",
+      "id": "FCEaJ",
+      "x": 1600,
+      "y": 0,
+      "name": "Style Guide",
+      "clip": true,
+      "width": 1440,
+      "fill": "$bg-light",
+      "layout": "vertical",
+      "children": [
+        {
+          "id": "i2DbRN",
+          "type": "ref",
+          "ref": "lWgMt",
+          "name": "Header",
+          "width": "fill_container"
+        },
+        {
+          "type": "frame",
+          "id": "iNKUK",
+          "name": "Body",
+          "width": "fill_container",
+          "layout": "vertical",
+          "gap": "$space-8",
+          "padding": [
+            64,
+            64,
+            96,
+            64
+          ],
+          "children": [
+            {
+              "type": "frame",
+              "id": "wAh7x",
+              "name": "Intro",
+              "width": "fill_container",
+              "layout": "vertical",
+              "gap": "$space-2",
+              "children": [
+                {
+                  "type": "rectangle",
+                  "cornerRadius": 2,
+                  "id": "qPfay",
+                  "name": "Accent",
+                  "fill": "$solar-amber",
+                  "width": 56,
+                  "height": 4
+                },
+                {
+                  "type": "text",
+                  "id": "AYJGG",
+                  "name": "Eyebrow",
+                  "fill": "$growth-green",
+                  "content": "DESIGN SYSTEM",
+                  "fontFamily": "$font-primary",
+                  "fontSize": 14,
+                  "fontWeight": "600",
+                  "letterSpacing": 1.5
+                },
+                {
+                  "type": "text",
+                  "id": "qSSlI",
+                  "name": "Title",
+                  "fill": "$ink",
+                  "content": "Grow My Solar Company",
+                  "lineHeight": "$lh-heading",
+                  "fontFamily": "$font-primary",
+                  "fontSize": "$fs-h1",
+                  "fontWeight": "700"
+                },
+                {
+                  "type": "text",
+                  "id": "dtxPg",
+                  "name": "Sub",
+                  "fill": "$ink-muted",
+                  "textGrowth": "fixed-width",
+                  "width": 720,
+                  "content": "Reusable design tokens and base component symbols for a solar-only marketing agency. Built around a thin amber/green accent motif and a sun-and-growth visual language.",
+                  "lineHeight": "$lh-body",
+                  "fontFamily": "$font-body",
+                  "fontSize": "$fs-body",
+                  "fontWeight": "normal"
+                }
+              ]
+            },
+            {
+              "type": "frame",
+              "id": "BhLIz",
+              "name": "Colors Section",
+              "width": "fill_container",
+              "layout": "vertical",
+              "gap": "$space-4",
+              "children": [
+                {
+                  "type": "frame",
+                  "id": "W9f9G",
+                  "name": "Header",
+                  "layout": "vertical",
+                  "gap": "$space-2",
+                  "children": [
+                    {
+                      "type": "rectangle",
+                      "cornerRadius": 2,
+                      "id": "Z2VRl",
+                      "name": "Accent",
+                      "fill": "$growth-green",
+                      "width": 40,
+                      "height": 3
+                    },
+                    {
+                      "type": "text",
+                      "id": "POYye",
+                      "name": "Title",
+                      "fill": "$ink",
+                      "content": "Colors",
+                      "fontFamily": "$font-primary",
+                      "fontSize": "$fs-h3",
+                      "fontWeight": "600"
+                    }
+                  ]
+                },
+                {
+                  "type": "frame",
+                  "id": "s5VYW",
+                  "name": "Swatches",
+                  "width": "fill_container",
+                  "gap": "$space-3",
+                  "children": [
+                    {
+                      "type": "frame",
+                      "id": "DDka3",
+                      "name": "primary-navy",
+                      "width": "fill_container",
+                      "layout": "vertical",
+                      "gap": "$space-2",
+                      "children": [
+                        {
+                          "type": "rectangle",
+                          "cornerRadius": "$radius",
+                          "id": "o3IUEg",
+                          "name": "Chip",
+                          "fill": "$primary-navy",
+                          "width": "fill_container",
+                          "height": 84
+                        },
+                        {
+                          "type": "text",
+                          "id": "Nb4Vq",
+                          "name": "Name",
+                          "fill": "$ink",
+                          "content": "primary-navy",
+                          "fontFamily": "$font-primary",
+                          "fontSize": 14,
+                          "fontWeight": "600"
+                        },
+                        {
+                          "type": "text",
+                          "id": "BLG70",
+                          "name": "Hex",
+                          "fill": "$ink-muted",
+                          "content": "#1B4D89",
+                          "fontFamily": "$font-body",
+                          "fontSize": 13,
+                          "fontWeight": "normal"
+                        }
+                      ]
+                    },
+                    {
+                      "type": "frame",
+                      "id": "T8yv7",
+                      "name": "solar-amber",
+                      "width": "fill_container",
+                      "layout": "vertical",
+                      "gap": "$space-2",
+                      "children": [
+                        {
+                          "type": "rectangle",
+                          "cornerRadius": "$radius",
+                          "id": "om9rf",
+                          "name": "Chip",
+                          "fill": "$solar-amber",
+                          "width": "fill_container",
+                          "height": 84
+                        },
+                        {
+                          "type": "text",
+                          "id": "h0AHt",
+                          "name": "Name",
+                          "fill": "$ink",
+                          "content": "solar-amber",
+                          "fontFamily": "$font-primary",
+                          "fontSize": 14,
+                          "fontWeight": "600"
+                        },
+                        {
+                          "type": "text",
+                          "id": "L9fXVP",
+                          "name": "Hex",
+                          "fill": "$ink-muted",
+                          "content": "#F5A623",
+                          "fontFamily": "$font-body",
+                          "fontSize": 13,
+                          "fontWeight": "normal"
+                        }
+                      ]
+                    },
+                    {
+                      "type": "frame",
+                      "id": "mKeTA",
+                      "name": "growth-green",
+                      "width": "fill_container",
+                      "layout": "vertical",
+                      "gap": "$space-2",
+                      "children": [
+                        {
+                          "type": "rectangle",
+                          "cornerRadius": "$radius",
+                          "id": "xocah",
+                          "name": "Chip",
+                          "fill": "$growth-green",
+                          "width": "fill_container",
+                          "height": 84
+                        },
+                        {
+                          "type": "text",
+                          "id": "iwMxv",
+                          "name": "Name",
+                          "fill": "$ink",
+                          "content": "growth-green",
+                          "fontFamily": "$font-primary",
+                          "fontSize": 14,
+                          "fontWeight": "600"
+                        },
+                        {
+                          "type": "text",
+                          "id": "BGYFG",
+                          "name": "Hex",
+                          "fill": "$ink-muted",
+                          "content": "#5BB430",
+                          "fontFamily": "$font-body",
+                          "fontSize": 13,
+                          "fontWeight": "normal"
+                        }
+                      ]
+                    },
+                    {
+                      "type": "frame",
+                      "id": "lsPlB",
+                      "name": "ink",
+                      "width": "fill_container",
+                      "layout": "vertical",
+                      "gap": "$space-2",
+                      "children": [
+                        {
+                          "type": "rectangle",
+                          "cornerRadius": "$radius",
+                          "id": "y22xk",
+                          "name": "Chip",
+                          "fill": "$ink",
+                          "width": "fill_container",
+                          "height": 84
+                        },
+                        {
+                          "type": "text",
+                          "id": "nPclb",
+                          "name": "Name",
+                          "fill": "$ink",
+                          "content": "ink",
+                          "fontFamily": "$font-primary",
+                          "fontSize": 14,
+                          "fontWeight": "600"
+                        },
+                        {
+                          "type": "text",
+                          "id": "V2tumy",
+                          "name": "Hex",
+                          "fill": "$ink-muted",
+                          "content": "#111827",
+                          "fontFamily": "$font-body",
+                          "fontSize": 13,
+                          "fontWeight": "normal"
+                        }
+                      ]
+                    },
+                    {
+                      "type": "frame",
+                      "id": "pbDyx",
+                      "name": "bg-light",
+                      "width": "fill_container",
+                      "layout": "vertical",
+                      "gap": "$space-2",
+                      "children": [
+                        {
+                          "type": "rectangle",
+                          "cornerRadius": "$radius",
+                          "id": "Mlpkm",
+                          "name": "Chip",
+                          "fill": "$bg-light",
+                          "width": "fill_container",
+                          "height": 84,
+                          "stroke": "$border-subtle",
+                          "strokeWidth": 1,
+                          "strokeAlignment": "inner"
+                        },
+                        {
+                          "type": "text",
+                          "id": "IbBdy",
+                          "name": "Name",
+                          "fill": "$ink",
+                          "content": "bg-light",
+                          "fontFamily": "$font-primary",
+                          "fontSize": 14,
+                          "fontWeight": "600"
+                        },
+                        {
+                          "type": "text",
+                          "id": "U3B17S",
+                          "name": "Hex",
+                          "fill": "$ink-muted",
+                          "content": "#F7F9FC",
+                          "fontFamily": "$font-body",
+                          "fontSize": 13,
+                          "fontWeight": "normal"
+                        }
+                      ]
+                    },
+                    {
+                      "type": "frame",
+                      "id": "usbpZ",
+                      "name": "bg-muted",
+                      "width": "fill_container",
+                      "layout": "vertical",
+                      "gap": "$space-2",
+                      "children": [
+                        {
+                          "type": "rectangle",
+                          "cornerRadius": "$radius",
+                          "id": "z0j3oj",
+                          "name": "Chip",
+                          "fill": "$bg-muted",
+                          "width": "fill_container",
+                          "height": 84,
+                          "stroke": "$border-subtle",
+                          "strokeWidth": 1,
+                          "strokeAlignment": "inner"
+                        },
+                        {
+                          "type": "text",
+                          "id": "nOwVC",
+                          "name": "Name",
+                          "fill": "$ink",
+                          "content": "bg-muted",
+                          "fontFamily": "$font-primary",
+                          "fontSize": 14,
+                          "fontWeight": "600"
+                        },
+                        {
+                          "type": "text",
+                          "id": "xhBcy",
+                          "name": "Hex",
+                          "fill": "$ink-muted",
+                          "content": "#E8EDF3",
+                          "fontFamily": "$font-body",
+                          "fontSize": 13,
+                          "fontWeight": "normal"
+                        }
+                      ]
+                    },
+                    {
+                      "type": "frame",
+                      "id": "i3STKM",
+                      "name": "white",
+                      "width": "fill_container",
+                      "layout": "vertical",
+                      "gap": "$space-2",
+                      "children": [
+                        {
+                          "type": "rectangle",
+                          "cornerRadius": "$radius",
+                          "id": "KdsAN",
+                          "name": "Chip",
+                          "fill": "$white",
+                          "width": "fill_container",
+                          "height": 84,
+                          "stroke": "$border-subtle",
+                          "strokeWidth": 1,
+                          "strokeAlignment": "inner"
+                        },
+                        {
+                          "type": "text",
+                          "id": "awM4T",
+                          "name": "Name",
+                          "fill": "$ink",
+                          "content": "white",
+                          "fontFamily": "$font-primary",
+                          "fontSize": 14,
+                          "fontWeight": "600"
+                        },
+                        {
+                          "type": "text",
+                          "id": "B4MsG",
+                          "name": "Hex",
+                          "fill": "$ink-muted",
+                          "content": "#FFFFFF",
+                          "fontFamily": "$font-body",
+                          "fontSize": 13,
+                          "fontWeight": "normal"
+                        }
+                      ]
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "type": "frame",
+              "id": "z90ntw",
+              "name": "Typography Section",
+              "width": "fill_container",
+              "layout": "vertical",
+              "gap": "$space-4",
+              "children": [
+                {
+                  "type": "frame",
+                  "id": "oqT6B",
+                  "name": "Header",
+                  "layout": "vertical",
+                  "gap": "$space-2",
+                  "children": [
+                    {
+                      "type": "rectangle",
+                      "cornerRadius": 2,
+                      "id": "WcuIw",
+                      "name": "Accent",
+                      "fill": "$growth-green",
+                      "width": 40,
+                      "height": 3
+                    },
+                    {
+                      "type": "text",
+                      "id": "j484GO",
+                      "name": "Title",
+                      "fill": "$ink",
+                      "content": "Typography",
+                      "fontFamily": "$font-primary",
+                      "fontSize": "$fs-h3",
+                      "fontWeight": "600"
+                    }
+                  ]
+                },
+                {
+                  "type": "text",
+                  "id": "WcMA6",
+                  "name": "Fonts",
+                  "fill": "$ink-muted",
+                  "content": "Headings: Plus Jakarta Sans  ·  Body: Inter",
+                  "fontFamily": "$font-body",
+                  "fontSize": 14,
+                  "fontWeight": "normal"
+                },
+                {
+                  "type": "frame",
+                  "id": "Aowet",
+                  "name": "H1 · 56 / Bold",
+                  "width": "fill_container",
+                  "stroke": "$border-subtle",
+                  "strokeWidth": {
+                    "bottom": 1
+                  },
+                  "strokeAlignment": "inner",
+                  "gap": "$space-5",
+                  "padding": [
+                    12,
+                    0
+                  ],
+                  "children": [
+                    {
+                      "type": "text",
+                      "id": "kPhez",
+                      "name": "Meta",
+                      "fill": "$ink-muted",
+                      "textGrowth": "fixed-width",
+                      "width": 220,
+                      "content": "H1 · 56 / Bold",
+                      "fontFamily": "$font-body",
+                      "fontSize": 13,
+                      "fontWeight": "normal"
+                    },
+                    {
+                      "type": "text",
+                      "id": "bdkHJ",
+                      "name": "Sample",
+                      "fill": "$ink",
+                      "textGrowth": "fixed-width",
+                      "width": "fill_container",
+                      "content": "Grow your solar business",
+                      "lineHeight": 1.1,
+                      "fontFamily": "$font-primary",
+                      "fontSize": "$fs-h1",
+                      "fontWeight": "700"
+                    }
+                  ]
+                },
+                {
+                  "type": "frame",
+                  "id": "h74gNh",
+                  "name": "H2 · 40 / Bold",
+                  "width": "fill_container",
+                  "stroke": "$border-subtle",
+                  "strokeWidth": {
+                    "bottom": 1
+                  },
+                  "strokeAlignment": "inner",
+                  "gap": "$space-5",
+                  "padding": [
+                    12,
+                    0
+                  ],
+                  "children": [
+                    {
+                      "type": "text",
+                      "id": "LCdip",
+                      "name": "Meta",
+                      "fill": "$ink-muted",
+                      "textGrowth": "fixed-width",
+                      "width": 220,
+                      "content": "H2 · 40 / Bold",
+                      "fontFamily": "$font-body",
+                      "fontSize": 13,
+                      "fontWeight": "normal"
+                    },
+                    {
+                      "type": "text",
+                      "id": "wmqju",
+                      "name": "Sample",
+                      "fill": "$ink",
+                      "textGrowth": "fixed-width",
+                      "width": "fill_container",
+                      "content": "Solar-only marketing",
+                      "lineHeight": 1.1,
+                      "fontFamily": "$font-primary",
+                      "fontSize": "$fs-h2",
+                      "fontWeight": "700"
+                    }
+                  ]
+                },
+                {
+                  "type": "frame",
+                  "id": "A3LtAa",
+                  "name": "H3 · 24 / Semibold",
+                  "width": "fill_container",
+                  "stroke": "$border-subtle",
+                  "strokeWidth": {
+                    "bottom": 1
+                  },
+                  "strokeAlignment": "inner",
+                  "gap": "$space-5",
+                  "padding": [
+                    12,
+                    0
+                  ],
+                  "children": [
+                    {
+                      "type": "text",
+                      "id": "fXgOP",
+                      "name": "Meta",
+                      "fill": "$ink-muted",
+                      "textGrowth": "fixed-width",
+                      "width": 220,
+                      "content": "H3 · 24 / Semibold",
+                      "fontFamily": "$font-body",
+                      "fontSize": 13,
+                      "fontWeight": "normal"
+                    },
+                    {
+                      "type": "text",
+                      "id": "w81CDJ",
+                      "name": "Sample",
+                      "fill": "$ink",
+                      "textGrowth": "fixed-width",
+                      "width": "fill_container",
+                      "content": "Exclusive lead generation",
+                      "lineHeight": 1.2,
+                      "fontFamily": "$font-primary",
+                      "fontSize": "$fs-h3",
+                      "fontWeight": "600"
+                    }
+                  ]
+                },
+                {
+                  "type": "frame",
+                  "id": "kEbV2",
+                  "name": "Body · 17 / Regular · 1.6",
+                  "width": "fill_container",
+                  "stroke": "$border-subtle",
+                  "strokeWidth": {
+                    "bottom": 1
+                  },
+                  "strokeAlignment": "inner",
+                  "gap": "$space-5",
+                  "padding": [
+                    12,
+                    0
+                  ],
+                  "children": [
+                    {
+                      "type": "text",
+                      "id": "W0XOr",
+                      "name": "Meta",
+                      "fill": "$ink-muted",
+                      "textGrowth": "fixed-width",
+                      "width": 220,
+                      "content": "Body · 17 / Regular · 1.6",
+                      "fontFamily": "$font-body",
+                      "fontSize": 13,
+                      "fontWeight": "normal"
+                    },
+                    {
+                      "type": "text",
+                      "id": "A2ijG",
+                      "name": "Sample",
+                      "fill": "$ink",
+                      "textGrowth": "fixed-width",
+                      "width": "fill_container",
+                      "content": "Body copy sets the tone for every page. We pair clear, friendly language with confident structure so homeowners understand the value of going solar.",
+                      "lineHeight": 1.6,
+                      "fontFamily": "$font-body",
+                      "fontSize": "$fs-body"
+                    }
+                  ]
+                },
+                {
+                  "type": "frame",
+                  "id": "g4HNIK",
+                  "name": "Small · 14 / Medium · Tracked",
+                  "width": "fill_container",
+                  "stroke": "$border-subtle",
+                  "strokeWidth": {
+                    "bottom": 1
+                  },
+                  "strokeAlignment": "inner",
+                  "gap": "$space-5",
+                  "padding": [
+                    12,
+                    0
+                  ],
+                  "children": [
+                    {
+                      "type": "text",
+                      "id": "dnxpp",
+                      "name": "Meta",
+                      "fill": "$ink-muted",
+                      "textGrowth": "fixed-width",
+                      "width": 220,
+                      "content": "Small · 14 / Medium · Tracked",
+                      "fontFamily": "$font-body",
+                      "fontSize": 13,
+                      "fontWeight": "normal"
+                    },
+                    {
+                      "type": "text",
+                      "id": "BxLmn",
+                      "name": "Sample",
+                      "fill": "$ink",
+                      "textGrowth": "fixed-width",
+                      "width": "fill_container",
+                      "content": "SMALL / LABEL · UPPERCASE",
+                      "lineHeight": 1.4,
+                      "fontFamily": "$font-body",
+                      "fontSize": "$fs-small",
+                      "fontWeight": "500",
+                      "letterSpacing": 1.5
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "type": "frame",
+              "id": "tAHf5",
+              "name": "Foundations Row",
+              "width": "fill_container",
+              "gap": "$space-6",
+              "children": [
+                {
+                  "type": "frame",
+                  "id": "uyIzp",
+                  "name": "Spacing Scale",
+                  "width": "fill_container",
+                  "layout": "vertical",
+                  "gap": "$space-4",
+                  "children": [
+                    {
+                      "type": "text",
+                      "id": "qs2yT",
+                      "name": "Title",
+                      "fill": "$ink",
+                      "content": "Spacing Scale",
+                      "fontFamily": "$font-primary",
+                      "fontSize": "$fs-h3",
+                      "fontWeight": "600"
+                    },
+                    {
+                      "type": "frame",
+                      "id": "SxcgS",
+                      "name": "Bars",
+                      "gap": "$space-3",
+                      "alignItems": "end",
+                      "children": [
+                        {
+                          "type": "frame",
+                          "id": "gNLxh",
+                          "name": "4",
+                          "layout": "vertical",
+                          "gap": "$space-2",
+                          "alignItems": "center",
+                          "children": [
+                            {
+                              "type": "rectangle",
+                              "cornerRadius": 3,
+                              "id": "a22fFX",
+                              "name": "Bar",
+                              "fill": "$primary-navy",
+                              "width": 28,
+                              "height": 4
+                            },
+                            {
+                              "type": "text",
+                              "id": "mnA92",
+                              "name": "Label",
+                              "fill": "$ink-muted",
+                              "content": "4",
+                              "fontFamily": "$font-body",
+                              "fontSize": 12,
+                              "fontWeight": "normal"
+                            }
+                          ]
+                        },
+                        {
+                          "type": "frame",
+                          "id": "lX5oK",
+                          "name": "8",
+                          "layout": "vertical",
+                          "gap": "$space-2",
+                          "alignItems": "center",
+                          "children": [
+                            {
+                              "type": "rectangle",
+                              "cornerRadius": 3,
+                              "id": "x3xtGs",
+                              "name": "Bar",
+                              "fill": "$primary-navy",
+                              "width": 28,
+                              "height": 8
+                            },
+                            {
+                              "type": "text",
+                              "id": "ZX2Vy",
+                              "name": "Label",
+                              "fill": "$ink-muted",
+                              "content": "8",
+                              "fontFamily": "$font-body",
+                              "fontSize": 12,
+                              "fontWeight": "normal"
+                            }
+                          ]
+                        },
+                        {
+                          "type": "frame",
+                          "id": "rMWqO",
+                          "name": "16",
+                          "layout": "vertical",
+                          "gap": "$space-2",
+                          "alignItems": "center",
+                          "children": [
+                            {
+                              "type": "rectangle",
+                              "cornerRadius": 3,
+                              "id": "lcWR5",
+                              "name": "Bar",
+                              "fill": "$primary-navy",
+                              "width": 28,
+                              "height": 16
+                            },
+                            {
+                              "type": "text",
+                              "id": "jT5Jw",
+                              "name": "Label",
+                              "fill": "$ink-muted",
+                              "content": "16",
+                              "fontFamily": "$font-body",
+                              "fontSize": 12,
+                              "fontWeight": "normal"
+                            }
+                          ]
+                        },
+                        {
+                          "type": "frame",
+                          "id": "lH0BU",
+                          "name": "24",
+                          "layout": "vertical",
+                          "gap": "$space-2",
+                          "alignItems": "center",
+                          "children": [
+                            {
+                              "type": "rectangle",
+                              "cornerRadius": 3,
+                              "id": "tXo2V",
+                              "name": "Bar",
+                              "fill": "$primary-navy",
+                              "width": 28,
+                              "height": 24
+                            },
+                            {
+                              "type": "text",
+                              "id": "miHzB",
+                              "name": "Label",
+                              "fill": "$ink-muted",
+                              "content": "24",
+                              "fontFamily": "$font-body",
+                              "fontSize": 12,
+                              "fontWeight": "normal"
+                            }
+                          ]
+                        },
+                        {
+                          "type": "frame",
+                          "id": "UJHjv",
+                          "name": "32",
+                          "layout": "vertical",
+                          "gap": "$space-2",
+                          "alignItems": "center",
+                          "children": [
+                            {
+                              "type": "rectangle",
+                              "cornerRadius": 3,
+                              "id": "V8NYkL",
+                              "name": "Bar",
+                              "fill": "$primary-navy",
+                              "width": 28,
+                              "height": 32
+                            },
+                            {
+                              "type": "text",
+                              "id": "p66YI",
+                              "name": "Label",
+                              "fill": "$ink-muted",
+                              "content": "32",
+                              "fontFamily": "$font-body",
+                              "fontSize": 12,
+                              "fontWeight": "normal"
+                            }
+                          ]
+                        },
+                        {
+                          "type": "frame",
+                          "id": "NGyL3",
+                          "name": "48",
+                          "layout": "vertical",
+                          "gap": "$space-2",
+                          "alignItems": "center",
+                          "children": [
+                            {
+                              "type": "rectangle",
+                              "cornerRadius": 3,
+                              "id": "Vf6Io",
+                              "name": "Bar",
+                              "fill": "$primary-navy",
+                              "width": 28,
+                              "height": 48
+                            },
+                            {
+                              "type": "text",
+                              "id": "EADbf",
+                              "name": "Label",
+                              "fill": "$ink-muted",
+                              "content": "48",
+                              "fontFamily": "$font-body",
+                              "fontSize": 12,
+                              "fontWeight": "normal"
+                            }
+                          ]
+                        },
+                        {
+                          "type": "frame",
+                          "id": "zs1pD",
+                          "name": "64",
+                          "layout": "vertical",
+                          "gap": "$space-2",
+                          "alignItems": "center",
+                          "children": [
+                            {
+                              "type": "rectangle",
+                              "cornerRadius": 3,
+                              "id": "d2zcQZ",
+                              "name": "Bar",
+                              "fill": "$primary-navy",
+                              "width": 28,
+                              "height": 64
+                            },
+                            {
+                              "type": "text",
+                              "id": "mCtaN",
+                              "name": "Label",
+                              "fill": "$ink-muted",
+                              "content": "64",
+                              "fontFamily": "$font-body",
+                              "fontSize": 12,
+                              "fontWeight": "normal"
+                            }
+                          ]
+                        },
+                        {
+                          "type": "frame",
+                          "id": "CmXB2",
+                          "name": "96",
+                          "layout": "vertical",
+                          "gap": "$space-2",
+                          "alignItems": "center",
+                          "children": [
+                            {
+                              "type": "rectangle",
+                              "cornerRadius": 3,
+                              "id": "T5Frg",
+                              "name": "Bar",
+                              "fill": "$primary-navy",
+                              "width": 28,
+                              "height": 96
+                            },
+                            {
+                              "type": "text",
+                              "id": "ebNFe",
+                              "name": "Label",
+                              "fill": "$ink-muted",
+                              "content": "96",
+                              "fontFamily": "$font-body",
+                              "fontSize": 12,
+                              "fontWeight": "normal"
+                            }
+                          ]
+                        }
+                      ]
+                    }
+                  ]
+                },
+                {
+                  "type": "frame",
+                  "id": "UimAv",
+                  "name": "Radius and Shadow",
+                  "width": 420,
+                  "layout": "vertical",
+                  "gap": "$space-4",
+                  "children": [
+                    {
+                      "type": "text",
+                      "id": "YkvdD",
+                      "name": "Title",
+                      "fill": "$ink",
+                      "content": "Radius & Shadow",
+                      "fontFamily": "$font-primary",
+                      "fontSize": "$fs-h3",
+                      "fontWeight": "600"
+                    },
+                    {
+                      "type": "frame",
+                      "id": "ZwAdw",
+                      "name": "Examples",
+                      "gap": "$space-4",
+                      "children": [
+                        {
+                          "type": "frame",
+                          "id": "bCnRS",
+                          "name": "Radius",
+                          "width": 180,
+                          "height": 100,
+                          "fill": "$white",
+                          "cornerRadius": "$radius",
+                          "stroke": "$border-subtle",
+                          "strokeWidth": 1,
+                          "strokeAlignment": "inner",
+                          "justifyContent": "center",
+                          "alignItems": "center",
+                          "children": [
+                            {
+                              "type": "text",
+                              "id": "hKzXx",
+                              "name": "Label",
+                              "fill": "$ink",
+                              "content": "Radius 10px",
+                              "fontFamily": "$font-primary",
+                              "fontSize": 15,
+                              "fontWeight": "600"
+                            }
+                          ]
+                        },
+                        {
+                          "type": "frame",
+                          "id": "SQ575",
+                          "name": "Shadow",
+                          "width": 180,
+                          "height": 100,
+                          "fill": "$white",
+                          "cornerRadius": "$radius",
+                          "effect": {
+                            "type": "shadow",
+                            "shadowType": "outer",
+                            "color": "#1B4D891F",
+                            "offset": {
+                              "x": 0,
+                              "y": 8
+                            },
+                            "blur": 28,
+                            "spread": -4
+                          },
+                          "justifyContent": "center",
+                          "alignItems": "center",
+                          "children": [
+                            {
+                              "type": "text",
+                              "id": "MunTy",
+                              "name": "Label",
+                              "fill": "$ink",
+                              "content": "Soft Shadow",
+                              "fontFamily": "$font-primary",
+                              "fontSize": 15,
+                              "fontWeight": "600"
+                            }
+                          ]
+                        }
+                      ]
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "type": "frame",
+              "id": "VVzwA",
+              "name": "Buttons Section",
+              "width": "fill_container",
+              "layout": "vertical",
+              "gap": "$space-4",
+              "children": [
+                {
+                  "type": "frame",
+                  "id": "NRM2m",
+                  "name": "Header",
+                  "layout": "vertical",
+                  "gap": "$space-2",
+                  "children": [
+                    {
+                      "type": "rectangle",
+                      "cornerRadius": 2,
+                      "id": "N0ZmgE",
+                      "name": "Accent",
+                      "fill": "$growth-green",
+                      "width": 40,
+                      "height": 3
+                    },
+                    {
+                      "type": "text",
+                      "id": "RIZFp",
+                      "name": "Title",
+                      "fill": "$ink",
+                      "content": "Buttons",
+                      "fontFamily": "$font-primary",
+                      "fontSize": "$fs-h3",
+                      "fontWeight": "600"
+                    }
+                  ]
+                },
+                {
+                  "type": "frame",
+                  "id": "h4vhz",
+                  "name": "Buttons Row",
+                  "gap": "$space-3",
+                  "alignItems": "center",
+                  "children": [
+                    {
+                      "id": "CPMOX",
+                      "type": "ref",
+                      "ref": "eLu8y",
+                      "name": "Primary",
+                      "descendants": {
+                        "ECpzF": {
+                          "content": "Get Your Free Audit"
+                        }
+                      }
+                    },
+                    {
+                      "id": "DnaS7",
+                      "type": "ref",
+                      "ref": "rFS07",
+                      "name": "Secondary",
+                      "descendants": {
+                        "dVDWX": {
+                          "content": "View Our Work"
+                        }
+                      }
+                    },
+                    {
+                      "id": "nY0yJ",
+                      "type": "ref",
+                      "ref": "lDXI1",
+                      "name": "Green",
+                      "descendants": {
+                        "nKAit": {
+                          "content": "Book a Call"
+                        }
+                      }
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "type": "frame",
+              "id": "TRcwr",
+              "name": "Service Cards Section",
+              "width": "fill_container",
+              "layout": "vertical",
+              "gap": "$space-4",
+              "children": [
+                {
+                  "type": "frame",
+                  "id": "o7Didl",
+                  "name": "Header",
+                  "layout": "vertical",
+                  "gap": "$space-2",
+                  "children": [
+                    {
+                      "type": "rectangle",
+                      "cornerRadius": 2,
+                      "id": "FhL8b",
+                      "name": "Accent",
+                      "fill": "$growth-green",
+                      "width": 40,
+                      "height": 3
+                    },
+                    {
+                      "type": "text",
+                      "id": "WwQvw",
+                      "name": "Title",
+                      "fill": "$ink",
+                      "content": "Service Cards",
+                      "fontFamily": "$font-primary",
+                      "fontSize": "$fs-h3",
+                      "fontWeight": "600"
+                    }
+                  ]
+                },
+                {
+                  "type": "frame",
+                  "id": "iLmuj",
+                  "name": "Row",
+                  "width": "fill_container",
+                  "gap": "$space-4",
+                  "children": [
+                    {
+                      "id": "FacNI",
+                      "type": "ref",
+                      "ref": "peEpP",
+                      "name": "SEO for Solar",
+                      "width": "fill_container",
+                      "descendants": {
+                        "OtxmS": {
+                          "icon": "search"
+                        },
+                        "Hnm1v": {
+                          "content": "SEO for Solar"
+                        },
+                        "idgDD": {
+                          "content": "Rank for high-intent solar searches across your service area and own local results."
+                        }
+                      }
+                    },
+                    {
+                      "id": "Yu2km",
+                      "type": "ref",
+                      "ref": "peEpP",
+                      "name": "Paid Ads (PPC)",
+                      "width": "fill_container",
+                      "descendants": {
+                        "OtxmS": {
+                          "icon": "target"
+                        },
+                        "Hnm1v": {
+                          "content": "Paid Ads (PPC)"
+                        },
+                        "idgDD": {
+                          "content": "Convert ready-to-buy homeowners with precise, solar-only paid campaigns."
+                        }
+                      }
+                    },
+                    {
+                      "id": "ViMHL",
+                      "type": "ref",
+                      "ref": "peEpP",
+                      "name": "Lead Generation",
+                      "width": "fill_container",
+                      "descendants": {
+                        "OtxmS": {
+                          "icon": "trending-up"
+                        },
+                        "Hnm1v": {
+                          "content": "Lead Generation"
+                        },
+                        "idgDD": {
+                          "content": "Exclusive, qualified solar leads routed straight to your sales team."
+                        }
+                      }
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "type": "frame",
+              "id": "ikC3X",
+              "name": "Stat Cards Section",
+              "width": "fill_container",
+              "layout": "vertical",
+              "gap": "$space-4",
+              "children": [
+                {
+                  "type": "frame",
+                  "id": "vIAEb",
+                  "name": "Header",
+                  "layout": "vertical",
+                  "gap": "$space-2",
+                  "children": [
+                    {
+                      "type": "rectangle",
+                      "cornerRadius": 2,
+                      "id": "xq0kV",
+                      "name": "Accent",
+                      "fill": "$growth-green",
+                      "width": 40,
+                      "height": 3
+                    },
+                    {
+                      "type": "text",
+                      "id": "oy6FS",
+                      "name": "Title",
+                      "fill": "$ink",
+                      "content": "Stat Cards",
+                      "fontFamily": "$font-primary",
+                      "fontSize": "$fs-h3",
+                      "fontWeight": "600"
+                    }
+                  ]
+                },
+                {
+                  "type": "frame",
+                  "id": "vkQe5",
+                  "name": "Row",
+                  "width": "fill_container",
+                  "gap": "$space-4",
+                  "children": [
+                    {
+                      "id": "CzciV",
+                      "type": "ref",
+                      "ref": "e6vJs",
+                      "name": "SOLAR CLIENTS SERVED",
+                      "width": "fill_container",
+                      "descendants": {
+                        "B2ts2G": {
+                          "content": "250+",
+                          "fill": "$primary-navy"
+                        },
+                        "Rq5rd": {
+                          "content": "SOLAR CLIENTS SERVED"
+                        }
+                      }
+                    },
+                    {
+                      "id": "TPDeX",
+                      "type": "ref",
+                      "ref": "e6vJs",
+                      "name": "AVG LEAD GROWTH",
+                      "width": "fill_container",
+                      "descendants": {
+                        "B2ts2G": {
+                          "content": "3.2x",
+                          "fill": "$solar-amber"
+                        },
+                        "Rq5rd": {
+                          "content": "AVG LEAD GROWTH"
+                        }
+                      }
+                    },
+                    {
+                      "id": "F78is",
+                      "type": "ref",
+                      "ref": "e6vJs",
+                      "name": "EXCLUSIVE LEADS",
+                      "width": "fill_container",
+                      "descendants": {
+                        "B2ts2G": {
+                          "content": "100%",
+                          "fill": "$growth-green"
+                        },
+                        "Rq5rd": {
+                          "content": "EXCLUSIVE LEADS"
+                        }
+                      }
+                    },
+                    {
+                      "id": "ou9Ly",
+                      "type": "ref",
+                      "ref": "e6vJs",
+                      "name": "COUNTRIES SERVED",
+                      "width": "fill_container",
+                      "descendants": {
+                        "B2ts2G": {
+                          "content": "2",
+                          "fill": "$primary-navy"
+                        },
+                        "Rq5rd": {
+                          "content": "COUNTRIES SERVED"
+                        }
+                      }
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "type": "frame",
+              "id": "r6ltto",
+              "name": "Blog Cards Section",
+              "width": "fill_container",
+              "layout": "vertical",
+              "gap": "$space-4",
+              "children": [
+                {
+                  "type": "frame",
+                  "id": "Xvi83",
+                  "name": "Header",
+                  "layout": "vertical",
+                  "gap": "$space-2",
+                  "children": [
+                    {
+                      "type": "rectangle",
+                      "cornerRadius": 2,
+                      "id": "s0B0ox",
+                      "name": "Accent",
+                      "fill": "$growth-green",
+                      "width": 40,
+                      "height": 3
+                    },
+                    {
+                      "type": "text",
+                      "id": "T6g3Z",
+                      "name": "Title",
+                      "fill": "$ink",
+                      "content": "Blog Cards",
+                      "fontFamily": "$font-primary",
+                      "fontSize": "$fs-h3",
+                      "fontWeight": "600"
+                    }
+                  ]
+                },
+                {
+                  "type": "frame",
+                  "id": "o4ZsR",
+                  "name": "Row",
+                  "width": "fill_container",
+                  "gap": "$space-4",
+                  "children": [
+                    {
+                      "id": "uns0X",
+                      "type": "ref",
+                      "ref": "mUVg7",
+                      "name": "5 Ways Solar Installers Win More Local Leads",
+                      "width": "fill_container",
+                      "descendants": {
+                        "P0DdKW": {
+                          "fill": {
+                            "type": "image",
+                            "enabled": true,
+                            "url": "https://images.unsplash.com/photo-1777103875742-f6a95cd4536e?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w4NDM0ODN8MHwxfHJhbmRvbXx8fHx8fHx8fDE3ODEzNzc0MTJ8&ixlib=rb-4.1.0&q=80&w=1080",
+                            "mode": "fill"
+                          }
+                        },
+                        "rAtJt": {
+                          "content": "LEAD GENERATION"
+                        },
+                        "FuMu5": {
+                          "content": "5 Ways Solar Installers Win More Local Leads"
+                        },
+                        "gCFLn": {
+                          "content": "Practical, solar-specific tactics to capture homeowners actively searching."
+                        },
+                        "V41YX": {
+                          "content": "5 min read"
+                        }
+                      }
+                    },
+                    {
+                      "id": "nzFrY",
+                      "type": "ref",
+                      "ref": "mUVg7",
+                      "name": "How Solar Companies Rank #1 on Google Maps",
+                      "width": "fill_container",
+                      "descendants": {
+                        "P0DdKW": {
+                          "fill": {
+                            "type": "image",
+                            "enabled": true,
+                            "url": "https://images.unsplash.com/photo-1623421809425-d2abeae0be0f?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w4NDM0ODN8MHwxfHJhbmRvbXx8fHx8fHx8fDE3ODEzNzc0MzJ8&ixlib=rb-4.1.0&q=80&w=1080",
+                            "mode": "fill"
+                          }
+                        },
+                        "rAtJt": {
+                          "content": "SEO"
+                        },
+                        "FuMu5": {
+                          "content": "How Solar Companies Rank #1 on Google Maps"
+                        },
+                        "gCFLn": {
+                          "content": "A step-by-step local SEO framework built for installers and EPCs."
+                        },
+                        "V41YX": {
+                          "content": "7 min read"
+                        }
+                      }
+                    },
+                    {
+                      "id": "UanEm",
+                      "type": "ref",
+                      "ref": "mUVg7",
+                      "name": "The Solar PPC Playbook for 2026",
+                      "width": "fill_container",
+                      "descendants": {
+                        "P0DdKW": {
+                          "fill": {
+                            "type": "image",
+                            "enabled": true,
+                            "url": "https://images.unsplash.com/photo-1780445392628-d6f5b9e5609b?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w4NDM0ODN8MHwxfHJhbmRvbXx8fHx8fHx8fDE3ODEzNzc0MTR8&ixlib=rb-4.1.0&q=80&w=1080",
+                            "mode": "fill"
+                          }
+                        },
+                        "rAtJt": {
+                          "content": "PAID ADS"
+                        },
+                        "FuMu5": {
+                          "content": "The Solar PPC Playbook for 2026"
+                        },
+                        "gCFLn": {
+                          "content": "Where to spend, what to bid, and how to keep cost-per-lead low."
+                        },
+                        "V41YX": {
+                          "content": "6 min read"
+                        }
+                      }
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "type": "frame",
+              "id": "u4fg9",
+              "name": "FAQ Accordion Section",
+              "width": "fill_container",
+              "layout": "vertical",
+              "gap": "$space-4",
+              "children": [
+                {
+                  "type": "frame",
+                  "id": "o31au",
+                  "name": "Header",
+                  "layout": "vertical",
+                  "gap": "$space-2",
+                  "children": [
+                    {
+                      "type": "rectangle",
+                      "cornerRadius": 2,
+                      "id": "cRsSb",
+                      "name": "Accent",
+                      "fill": "$growth-green",
+                      "width": 40,
+                      "height": 3
+                    },
+                    {
+                      "type": "text",
+                      "id": "We54E",
+                      "name": "Title",
+                      "fill": "$ink",
+                      "content": "FAQ Accordion",
+                      "fontFamily": "$font-primary",
+                      "fontSize": "$fs-h3",
+                      "fontWeight": "600"
+                    }
+                  ]
+                },
+                {
+                  "type": "frame",
+                  "id": "ykb70",
+                  "name": "Items",
+                  "width": 760,
+                  "layout": "vertical",
+                  "children": [
+                    {
+                      "id": "EIwlP",
+                      "type": "ref",
+                      "ref": "HyQ0q",
+                      "name": "How do you generate exclusive solar leads?",
+                      "width": "fill_container",
+                      "descendants": {
+                        "Ho57a": {
+                          "content": "How do you generate exclusive solar leads?"
+                        },
+                        "xshML": {
+                          "icon": "chevron-down"
+                        },
+                        "n5prI": {
+                          "content": "We build solar-only campaigns that drive intent-based traffic and route every lead exclusively to your business — never shared or resold."
+                        }
+                      }
+                    },
+                    {
+                      "id": "P7uql",
+                      "type": "ref",
+                      "ref": "HyQ0q",
+                      "name": "Do you work with both residential and commercial solar?",
+                      "width": "fill_container",
+                      "descendants": {
+                        "Ho57a": {
+                          "content": "Do you work with both residential and commercial solar?"
+                        },
+                        "xshML": {
+                          "icon": "plus"
+                        },
+                        "n5prI": {
+                          "enabled": false
+                        }
+                      }
+                    },
+                    {
+                      "id": "Zs5pp",
+                      "type": "ref",
+                      "ref": "HyQ0q",
+                      "name": "Which regions do you serve?",
+                      "width": "fill_container",
+                      "descendants": {
+                        "Ho57a": {
+                          "content": "Which regions do you serve?"
+                        },
+                        "xshML": {
+                          "icon": "plus"
+                        },
+                        "n5prI": {
+                          "enabled": false
+                        }
+                      }
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "SJ4xE",
+          "type": "ref",
+          "ref": "Trxds",
+          "name": "CTABand",
+          "width": "fill_container"
+        },
+        {
+          "id": "UBbOv",
+          "type": "ref",
+          "ref": "Mvxiu",
+          "name": "Footer",
+          "width": "fill_container"
+        }
+      ]
+    },
+    {
+      "type": "frame",
+      "id": "XnLDy",
+      "x": 3240,
+      "y": 0,
+      "name": "Landing Page",
+      "clip": true,
+      "width": 1440,
+      "fill": "$white",
+      "layout": "vertical",
+      "children": [
+        {
+          "id": "GeDcO",
+          "type": "ref",
+          "ref": "lWgMt",
+          "name": "Header",
+          "width": "fill_container"
+        },
+        {
+          "type": "frame",
+          "id": "cejGu",
+          "name": "Hero",
+          "clip": true,
+          "width": "fill_container",
+          "height": 760,
+          "fill": {
+            "type": "gradient",
+            "gradientType": "linear",
+            "enabled": true,
+            "rotation": -58,
+            "size": {
+              "height": 1
+            },
+            "colors": [
+              {
+                "color": "#0F2F52",
+                "position": 0
+              },
+              {
+                "color": "#1B4D89",
+                "position": 0.62
+              },
+              {
+                "color": "#2A6FB5",
+                "position": 1
+              }
+            ]
+          },
+          "layout": "none",
+          "children": [
+            {
+              "type": "ellipse",
+              "id": "Zhov5",
+              "layoutPosition": "absolute",
+              "x": 780,
+              "y": 300,
+              "name": "Corner Amber Bleed",
+              "fill": {
+                "type": "gradient",
+                "gradientType": "radial",
+                "enabled": true,
+                "rotation": 0,
+                "size": {
+                  "width": 1,
+                  "height": 1
+                },
+                "colors": [
+                  {
+                    "color": "#F5A623B3",
+                    "position": 0
+                  },
+                  {
+                    "color": "#F5A62333",
+                    "position": 0.5
+                  },
+                  {
+                    "color": "#F5A62300",
+                    "position": 1
+                  }
+                ]
+              },
+              "width": 900,
+              "height": 760
+            },
+            {
+              "type": "ellipse",
+              "id": "W5B0Z",
+              "layoutPosition": "absolute",
+              "x": 760,
+              "y": -220,
+              "name": "Sun Glow",
+              "fill": {
+                "type": "gradient",
+                "gradientType": "radial",
+                "enabled": true,
+                "rotation": 0,
+                "size": {
+                  "width": 1,
+                  "height": 1
+                },
+                "colors": [
+                  {
+                    "color": "#FFD27AAB",
+                    "position": 0
+                  },
+                  {
+                    "color": "#F5A62347",
+                    "position": 0.5
+                  },
+                  {
+                    "color": "#F5A62300",
+                    "position": 1
+                  }
+                ]
+              },
+              "width": 680,
+              "height": 680
+            },
+            {
+              "type": "rectangle",
+              "id": "Hpn1y",
+              "layoutPosition": "absolute",
+              "x": 0,
+              "y": 0,
+              "name": "Grain Overlay",
+              "opacity": 0.1,
+              "fill": {
+                "type": "shader",
+                "enabled": true,
+                "url": "grain.glsl",
+                "blendMode": "overlay"
+              },
+              "width": 1440,
+              "height": 760
+            },
+            {
+              "type": "frame",
+              "id": "uKmc5",
+              "layoutPosition": "absolute",
+              "x": 96,
+              "y": 168,
+              "name": "Hero Content",
+              "width": 780,
+              "layout": "vertical",
+              "gap": "$space-4",
+              "children": [
+                {
+                  "type": "rectangle",
+                  "cornerRadius": 2,
+                  "id": "a13dl",
+                  "name": "Accent Line",
+                  "fill": "$solar-amber",
+                  "width": 56,
+                  "height": 3
+                },
+                {
+                  "type": "text",
+                  "id": "TyRMw",
+                  "name": "Eyebrow",
+                  "fill": "$solar-amber",
+                  "content": "SOLAR-ONLY MARKETING AGENCY",
+                  "fontFamily": "$font-primary",
+                  "fontSize": 14,
+                  "fontWeight": "600",
+                  "letterSpacing": 1.12
+                },
+                {
+                  "type": "text",
+                  "id": "EG3Ug",
+                  "name": "Headline",
+                  "fill": "$white",
+                  "textGrowth": "fixed-width",
+                  "width": 760,
+                  "content": "Solar-only marketing that generates exclusive leads.",
+                  "lineHeight": 1.05,
+                  "fontFamily": "$font-primary",
+                  "fontSize": 64,
+                  "fontWeight": "800",
+                  "letterSpacing": -1.3
+                },
+                {
+                  "type": "text",
+                  "id": "GkiP5",
+                  "name": "Subtext",
+                  "fill": "#FFFFFFCC",
+                  "textGrowth": "fixed-width",
+                  "width": 600,
+                  "content": "We help solar installers and EPCs across the US and India attract high-intent homeowners and turn them into booked appointments — never shared, always exclusive.",
+                  "lineHeight": "$lh-body",
+                  "fontFamily": "$font-body",
+                  "fontSize": 18,
+                  "fontWeight": "normal"
+                },
+                {
+                  "type": "frame",
+                  "id": "b102K",
+                  "name": "CTA Row",
+                  "gap": "$space-3",
+                  "padding": [
+                    12,
+                    0,
+                    0,
+                    0
+                  ],
+                  "alignItems": "center",
+                  "children": [
+                    {
+                      "id": "mv1Cd",
+                      "type": "ref",
+                      "ref": "eLu8y",
+                      "name": "Primary CTA",
+                      "descendants": {
+                        "ECpzF": {
+                          "content": "Get Your Free Solar Marketing Audit"
+                        }
+                      }
+                    },
+                    {
+                      "id": "BbYuA",
+                      "type": "ref",
+                      "ref": "rFS07",
+                      "name": "Secondary CTA",
+                      "fill": "#FFFFFF00",
+                      "stroke": "#FFFFFF66",
+                      "descendants": {
+                        "dVDWX": {
+                          "content": "See Our Work",
+                          "fill": "$white"
+                        }
+                      }
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "type": "path",
+              "id": "Ncs31",
+              "layoutPosition": "absolute",
+              "x": 706,
+              "y": 150,
+              "name": "Panel Grid",
+              "geometry": "M34 558.1l125.9-21.9 27.3-51.6-125.2 21.4z m132.5-23l125.9-21.9 26.7-51.2-125.3 21.4z m132.5-23l125.9-21.9 26-50.7-125.2 21.4z m132.5-23l125.9-21.9 25.4-50.3-125.3 21.4z m-367.8 13.6l125.3-21.4 37.6-71.2-124.3 20.8z m131.8-22.5l125.3-21.4 36.8-70.6-124.4 20.8z m131.8-22.5l125.3-21.4 35.9-70-124.4 20.8z m131.8-22.5l125.3-21.4 35-69.4-124.3 20.8z m-354.7-8.3l124.4-20.8 42.8-81.1-123.3 20.1z m130.9-21.9l124.3-20.8 41.9-80.4-123.3 20.1z m130.9-21.9l124.3-20.7 40.9-79.7-123.3 20.1z m130.8-21.8l124.4-20.8 39.9-79-123.4 20.1z m-346.3-20.7l123.3-20.1 46.7-88.2-122.3 19.3z m129.8-21.1l123.4-20.1 45.6-87.5-122.3 19.3z m129.8-21.1l123.4-20.1 44.5-86.8-122.3 19.4z m129.9-21.2l123.3-20.1 43.4-85.9-122.2 19.3z m-339.2-30.4l122.3-19.3 49.7-94-121.1 18.5z m128.7-20.3l122.3-19.4 48.5-93.1-121.1 18.5z m128.7-20.4l122.2-19.3 47.4-92.4-121.1 18.6z m128.7-20.3l122.2-19.3 46.3-91.6-121.1 18.5z",
+              "viewBox": [
+                0,
+                0,
+                760,
+                620
+              ],
+              "fill": {
+                "type": "gradient",
+                "gradientType": "linear",
+                "enabled": true,
+                "rotation": -52,
+                "size": {
+                  "height": 1
+                },
+                "colors": [
+                  {
+                    "color": "#0A1F38",
+                    "position": 0
+                  },
+                  {
+                    "color": "#16467E",
+                    "position": 0.7
+                  },
+                  {
+                    "color": "#2E73B8",
+                    "position": 1
+                  }
+                ]
+              },
+              "width": 720,
+              "height": 587,
+              "stroke": "#F5A6235C",
+              "strokeWidth": 1
+            },
+            {
+              "type": "group",
+              "id": "bl2LD",
+              "x": 792,
+              "y": 150,
+              "name": "Growth Arrow",
+              "children": [
+                {
+                  "type": "path",
+                  "id": "I8pgG",
+                  "x": 0,
+                  "y": 0,
+                  "name": "Shaft",
+                  "geometry": "M40 540c190-70 260-220 480-390",
+                  "viewBox": [
+                    0,
+                    0,
+                    600,
+                    560
+                  ],
+                  "fill": "#00000000",
+                  "width": 600,
+                  "height": 540,
+                  "stroke": "$growth-green",
+                  "strokeWidth": 18,
+                  "strokeLinecap": "round",
+                  "effect": {
+                    "type": "shadow",
+                    "shadowType": "outer",
+                    "color": "#5BB43080",
+                    "offset": {
+                      "x": 0,
+                      "y": 8
+                    },
+                    "blur": 30,
+                    "spread": -2
+                  }
+                },
+                {
+                  "type": "path",
+                  "id": "uJaXX",
+                  "x": 0,
+                  "y": 0,
+                  "name": "Head",
+                  "geometry": "M556 96l-70 42 62 40z",
+                  "viewBox": [
+                    0,
+                    0,
+                    600,
+                    560
+                  ],
+                  "fill": "$growth-green",
+                  "width": 600,
+                  "height": 540,
+                  "effect": {
+                    "type": "shadow",
+                    "shadowType": "outer",
+                    "color": "#5BB43080",
+                    "offset": {
+                      "x": 0,
+                      "y": 8
+                    },
+                    "blur": 30,
+                    "spread": -2
+                  }
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "frame",
+          "id": "LUUrh",
+          "name": "Trust Bar",
+          "clip": true,
+          "width": "fill_container",
+          "fill": "$white",
+          "stroke": "$border-subtle",
+          "strokeWidth": {
+            "bottom": 1
+          },
+          "strokeAlignment": "inner",
+          "gap": "$space-6",
+          "padding": [
+            28,
+            96
+          ],
+          "justifyContent": "space_between",
+          "alignItems": "center",
+          "children": [
+            {
+              "type": "text",
+              "id": "oSo3y",
+              "name": "Label",
+              "fill": "$ink-muted",
+              "textGrowth": "fixed-width",
+              "width": 200,
+              "content": "TRUSTED BY SOLAR LEADERS IN THE US & INDIA",
+              "lineHeight": 1.3,
+              "fontFamily": "$font-primary",
+              "fontSize": 13,
+              "fontWeight": "600",
+              "letterSpacing": 1.2
+            },
+            {
+              "type": "frame",
+              "id": "EwufI",
+              "name": "Logos",
+              "gap": "$space-7",
+              "alignItems": "center",
+              "children": [
+                {
+                  "type": "text",
+                  "id": "t4zcV",
+                  "name": "SolarEdge",
+                  "fill": "#9AA6B5",
+                  "content": "SolarEdge",
+                  "fontFamily": "$font-primary",
+                  "fontSize": 20,
+                  "fontWeight": "700"
+                },
+                {
+                  "type": "text",
+                  "id": "wxdgR",
+                  "name": "Enphase",
+                  "fill": "#9AA6B5",
+                  "content": "Enphase",
+                  "fontFamily": "$font-primary",
+                  "fontSize": 20,
+                  "fontWeight": "700"
+                },
+                {
+                  "type": "text",
+                  "id": "oKgA0",
+                  "name": "SunPower",
+                  "fill": "#9AA6B5",
+                  "content": "SunPower",
+                  "fontFamily": "$font-primary",
+                  "fontSize": 20,
+                  "fontWeight": "700"
+                },
+                {
+                  "type": "text",
+                  "id": "Q9Kbh9",
+                  "name": "Luminous",
+                  "fill": "#9AA6B5",
+                  "content": "Luminous",
+                  "fontFamily": "$font-primary",
+                  "fontSize": 20,
+                  "fontWeight": "700"
+                },
+                {
+                  "type": "text",
+                  "id": "eRdUQ",
+                  "name": "Tata Power",
+                  "fill": "#9AA6B5",
+                  "content": "Tata Power",
+                  "fontFamily": "$font-primary",
+                  "fontSize": 20,
+                  "fontWeight": "700"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "frame",
+          "id": "d0I2u",
+          "name": "Services Section",
+          "clip": true,
+          "width": "fill_container",
+          "fill": "$white",
+          "layout": "vertical",
+          "gap": "$space-7",
+          "padding": 96,
+          "children": [
+            {
+              "type": "ellipse",
+              "id": "ELu26",
+              "layoutPosition": "absolute",
+              "x": -220,
+              "y": -160,
+              "name": "Watermark",
+              "fill": {
+                "type": "gradient",
+                "gradientType": "radial",
+                "enabled": true,
+                "rotation": 0,
+                "size": {
+                  "width": 1,
+                  "height": 1
+                },
+                "colors": [
+                  {
+                    "color": "#F5A6230F",
+                    "position": 0
+                  },
+                  {
+                    "color": "#F5A62300",
+                    "position": 1
+                  }
+                ]
+              },
+              "width": 560,
+              "height": 560
+            },
+            {
+              "type": "frame",
+              "id": "WTxoY",
+              "name": "Section Head",
+              "width": "fill_container",
+              "gap": "$space-6",
+              "justifyContent": "space_between",
+              "alignItems": "end",
+              "children": [
+                {
+                  "type": "frame",
+                  "id": "aQW3T",
+                  "name": "Head Left",
+                  "width": 620,
+                  "layout": "vertical",
+                  "gap": "$space-3",
+                  "children": [
+                    {
+                      "type": "rectangle",
+                      "cornerRadius": 2,
+                      "id": "Srd3a",
+                      "name": "Accent",
+                      "fill": "$solar-amber",
+                      "width": 44,
+                      "height": 3
+                    },
+                    {
+                      "type": "text",
+                      "id": "w61Tl",
+                      "name": "Eyebrow",
+                      "fill": "$solar-amber",
+                      "content": "WHAT WE DO",
+                      "fontFamily": "$font-primary",
+                      "fontSize": 14,
+                      "fontWeight": "600",
+                      "letterSpacing": 1.12
+                    },
+                    {
+                      "type": "text",
+                      "id": "ag6VX",
+                      "name": "Title",
+                      "fill": "$ink",
+                      "textGrowth": "fixed-width",
+                      "width": "fill_container",
+                      "content": "Built only for solar. Engineered for growth.",
+                      "lineHeight": 1.1,
+                      "fontFamily": "$font-primary",
+                      "fontSize": "$fs-h2",
+                      "fontWeight": "800",
+                      "letterSpacing": -0.8
+                    }
+                  ]
+                },
+                {
+                  "type": "frame",
+                  "id": "Jh8Iw",
+                  "name": "Head Right",
+                  "width": 380,
+                  "layout": "vertical",
+                  "gap": "$space-4",
+                  "children": [
+                    {
+                      "type": "text",
+                      "id": "xSRzJ",
+                      "name": "Intro",
+                      "fill": "$ink-muted",
+                      "textGrowth": "fixed-width",
+                      "width": "fill_container",
+                      "content": "Every channel works toward one outcome: exclusive, sales-ready solar leads for your business.",
+                      "lineHeight": "$lh-body",
+                      "fontFamily": "$font-body",
+                      "fontSize": "$fs-body",
+                      "fontWeight": "normal"
+                    },
+                    {
+                      "id": "W74B07",
+                      "type": "ref",
+                      "ref": "rFS07",
+                      "name": "All Services Btn",
+                      "descendants": {
+                        "dVDWX": {
+                          "content": "Explore All Services"
+                        }
+                      }
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "type": "frame",
+              "id": "oLfLx",
+              "name": "Cards Row",
+              "width": "fill_container",
+              "gap": "$space-4",
+              "children": [
+                {
+                  "type": "frame",
+                  "id": "Q9WRBn",
+                  "name": "SEO for Solar Wrap",
+                  "width": "fill_container",
+                  "layout": "vertical",
+                  "children": [
+                    {
+                      "id": "Z9NfD",
+                      "type": "ref",
+                      "ref": "peEpP",
+                      "name": "SEO for Solar",
+                      "width": "fill_container",
+                      "descendants": {
+                        "OtxmS": {
+                          "icon": "search"
+                        },
+                        "Hnm1v": {
+                          "content": "SEO for Solar"
+                        },
+                        "idgDD": {
+                          "content": "Rank for high-intent solar searches across your service area and own local results."
+                        }
+                      }
+                    }
+                  ]
+                },
+                {
+                  "type": "frame",
+                  "id": "mZqYD",
+                  "name": "Paid Ads (PPC) Wrap",
+                  "width": "fill_container",
+                  "layout": "vertical",
+                  "padding": [
+                    36,
+                    0,
+                    0,
+                    0
+                  ],
+                  "children": [
+                    {
+                      "id": "jtHY1",
+                      "type": "ref",
+                      "ref": "peEpP",
+                      "name": "Paid Ads (PPC)",
+                      "width": "fill_container",
+                      "descendants": {
+                        "OtxmS": {
+                          "icon": "target"
+                        },
+                        "Hnm1v": {
+                          "content": "Paid Ads (PPC)"
+                        },
+                        "idgDD": {
+                          "content": "Convert ready-to-buy homeowners with precise, solar-only paid campaigns."
+                        }
+                      }
+                    }
+                  ]
+                },
+                {
+                  "type": "frame",
+                  "id": "rOtdR",
+                  "name": "Lead Generation Wrap",
+                  "width": "fill_container",
+                  "layout": "vertical",
+                  "children": [
+                    {
+                      "id": "RRGIo",
+                      "type": "ref",
+                      "ref": "peEpP",
+                      "name": "Lead Generation",
+                      "width": "fill_container",
+                      "descendants": {
+                        "OtxmS": {
+                          "icon": "trending-up"
+                        },
+                        "Hnm1v": {
+                          "content": "Lead Generation"
+                        },
+                        "idgDD": {
+                          "content": "Exclusive, qualified solar leads routed straight to your sales team."
+                        }
+                      }
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "frame",
+          "id": "rpn6k",
+          "name": "By The Numbers",
+          "clip": true,
+          "width": "fill_container",
+          "fill": "$bg-light",
+          "gap": "$space-7",
+          "padding": 96,
+          "children": [
+            {
+              "type": "ellipse",
+              "id": "c1cHTt",
+              "layoutPosition": "absolute",
+              "x": 1080,
+              "y": 280,
+              "name": "Watermark",
+              "fill": {
+                "type": "gradient",
+                "gradientType": "radial",
+                "enabled": true,
+                "rotation": 0,
+                "size": {
+                  "width": 1,
+                  "height": 1
+                },
+                "colors": [
+                  {
+                    "color": "#1B4D890F",
+                    "position": 0
+                  },
+                  {
+                    "color": "#1B4D8900",
+                    "position": 1
+                  }
+                ]
+              },
+              "width": 620,
+              "height": 620
+            },
+            {
+              "type": "frame",
+              "id": "HB1g5",
+              "name": "Head",
+              "width": 420,
+              "layout": "vertical",
+              "gap": "$space-3",
+              "children": [
+                {
+                  "type": "rectangle",
+                  "cornerRadius": 2,
+                  "id": "CS736",
+                  "name": "Accent",
+                  "fill": "$solar-amber",
+                  "width": 44,
+                  "height": 3
+                },
+                {
+                  "type": "text",
+                  "id": "vpuK0",
+                  "name": "Eyebrow",
+                  "fill": "$solar-amber",
+                  "content": "BY THE NUMBERS",
+                  "fontFamily": "$font-primary",
+                  "fontSize": 14,
+                  "fontWeight": "600",
+                  "letterSpacing": 1.12
+                },
+                {
+                  "type": "text",
+                  "id": "OQ2cU",
+                  "name": "Title",
+                  "fill": "$ink",
+                  "textGrowth": "fixed-width",
+                  "width": "fill_container",
+                  "content": "Momentum you can measure.",
+                  "lineHeight": 1.1,
+                  "fontFamily": "$font-primary",
+                  "fontSize": "$fs-h2",
+                  "fontWeight": "800",
+                  "letterSpacing": -0.8
+                },
+                {
+                  "type": "text",
+                  "id": "Q1BSkG",
+                  "name": "Body",
+                  "fill": "$ink-muted",
+                  "textGrowth": "fixed-width",
+                  "width": "fill_container",
+                  "content": "Results from solar-only campaigns we run for installers and EPCs on two continents.",
+                  "lineHeight": "$lh-body",
+                  "fontFamily": "$font-body",
+                  "fontSize": "$fs-body",
+                  "fontWeight": "normal"
+                }
+              ]
+            },
+            {
+              "type": "frame",
+              "id": "uMNq7",
+              "name": "Stat Grid",
+              "width": "fill_container",
+              "layout": "vertical",
+              "gap": "$space-4",
+              "children": [
+                {
+                  "type": "frame",
+                  "id": "n4Eml",
+                  "name": "Row",
+                  "width": "fill_container",
+                  "gap": "$space-4",
+                  "children": [
+                    {
+                      "id": "udXRS",
+                      "type": "ref",
+                      "ref": "e6vJs",
+                      "name": "SOLAR CLIENTS SERVED",
+                      "width": "fill_container",
+                      "descendants": {
+                        "B2ts2G": {
+                          "content": "250+",
+                          "fill": "$primary-navy"
+                        },
+                        "Rq5rd": {
+                          "content": "SOLAR CLIENTS SERVED"
+                        }
+                      }
+                    },
+                    {
+                      "id": "aoyg1",
+                      "type": "ref",
+                      "ref": "e6vJs",
+                      "name": "AVERAGE LEAD GROWTH",
+                      "width": "fill_container",
+                      "descendants": {
+                        "B2ts2G": {
+                          "content": "3.2x",
+                          "fill": "$primary-navy"
+                        },
+                        "Rq5rd": {
+                          "content": "AVERAGE LEAD GROWTH"
+                        }
+                      }
+                    }
+                  ]
+                },
+                {
+                  "type": "frame",
+                  "id": "yQoBE",
+                  "name": "Row",
+                  "width": "fill_container",
+                  "gap": "$space-4",
+                  "children": [
+                    {
+                      "id": "I5GQZf",
+                      "type": "ref",
+                      "ref": "e6vJs",
+                      "name": "EXCLUSIVE LEADS",
+                      "width": "fill_container",
+                      "descendants": {
+                        "B2ts2G": {
+                          "content": "100%",
+                          "fill": "$primary-navy"
+                        },
+                        "Rq5rd": {
+                          "content": "EXCLUSIVE LEADS"
+                        }
+                      }
+                    },
+                    {
+                      "id": "kVXEn",
+                      "type": "ref",
+                      "ref": "e6vJs",
+                      "name": "COUNTRIES SERVED",
+                      "width": "fill_container",
+                      "descendants": {
+                        "B2ts2G": {
+                          "content": "2",
+                          "fill": "$primary-navy"
+                        },
+                        "Rq5rd": {
+                          "content": "COUNTRIES SERVED"
+                        }
+                      }
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "frame",
+          "id": "rRGEs",
+          "name": "Blog Section",
+          "clip": true,
+          "width": "fill_container",
+          "fill": "$white",
+          "layout": "vertical",
+          "gap": "$space-6",
+          "padding": 96,
+          "children": [
+            {
+              "type": "frame",
+              "id": "QwBKH",
+              "name": "Section Head",
+              "width": "fill_container",
+              "gap": "$space-6",
+              "justifyContent": "space_between",
+              "alignItems": "end",
+              "children": [
+                {
+                  "type": "frame",
+                  "id": "vMn9A",
+                  "name": "Head Left",
+                  "layout": "vertical",
+                  "gap": "$space-3",
+                  "children": [
+                    {
+                      "type": "rectangle",
+                      "cornerRadius": 2,
+                      "id": "X26xPy",
+                      "name": "Accent",
+                      "fill": "$solar-amber",
+                      "width": 44,
+                      "height": 3
+                    },
+                    {
+                      "type": "text",
+                      "id": "v1qpLY",
+                      "name": "Eyebrow",
+                      "fill": "$solar-amber",
+                      "content": "INSIGHTS",
+                      "fontFamily": "$font-primary",
+                      "fontSize": 14,
+                      "fontWeight": "600",
+                      "letterSpacing": 1.12
+                    },
+                    {
+                      "type": "text",
+                      "id": "tJrsO",
+                      "name": "Title",
+                      "fill": "$ink",
+                      "content": "Solar marketing, decoded.",
+                      "lineHeight": 1.1,
+                      "fontFamily": "$font-primary",
+                      "fontSize": "$fs-h2",
+                      "fontWeight": "800",
+                      "letterSpacing": -0.8
+                    }
+                  ]
+                },
+                {
+                  "id": "M0g3Zc",
+                  "type": "ref",
+                  "ref": "rFS07",
+                  "name": "View All Btn",
+                  "descendants": {
+                    "dVDWX": {
+                      "content": "View All Articles"
+                    }
+                  }
+                }
+              ]
+            },
+            {
+              "type": "frame",
+              "id": "eKAnr",
+              "name": "Cards Row",
+              "width": "fill_container",
+              "gap": "$space-4",
+              "children": [
+                {
+                  "id": "BiI70",
+                  "type": "ref",
+                  "ref": "mUVg7",
+                  "name": "5 Ways Solar Installers Win More Local Leads",
+                  "width": "fill_container",
+                  "descendants": {
+                    "P0DdKW": {
+                      "fill": {
+                        "type": "image",
+                        "enabled": true,
+                        "url": "https://images.unsplash.com/photo-1768486173287-768bcfbad69d?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w4NDM0ODN8MHwxfHJhbmRvbXx8fHx8fHx8fDE3ODEzNzgwNTN8&ixlib=rb-4.1.0&q=80&w=1080",
+                        "mode": "fill"
+                      }
+                    },
+                    "rAtJt": {
+                      "content": "LEAD GENERATION"
+                    },
+                    "FuMu5": {
+                      "content": "5 Ways Solar Installers Win More Local Leads"
+                    },
+                    "gCFLn": {
+                      "content": "Practical, solar-specific tactics to capture homeowners actively searching."
+                    },
+                    "V41YX": {
+                      "content": "5 min read"
+                    }
+                  }
+                },
+                {
+                  "id": "wmLHr",
+                  "type": "ref",
+                  "ref": "mUVg7",
+                  "name": "How Solar Companies Rank #1 on Google Maps",
+                  "width": "fill_container",
+                  "descendants": {
+                    "P0DdKW": {
+                      "fill": {
+                        "type": "image",
+                        "enabled": true,
+                        "url": "https://images.unsplash.com/photo-1714985576682-e5f8565093bb?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w4NDM0ODN8MHwxfHJhbmRvbXx8fHx8fHx8fDE3ODEzNzgwNTR8&ixlib=rb-4.1.0&q=80&w=1080",
+                        "mode": "fill"
+                      }
+                    },
+                    "rAtJt": {
+                      "content": "SEO"
+                    },
+                    "FuMu5": {
+                      "content": "How Solar Companies Rank #1 on Google Maps"
+                    },
+                    "gCFLn": {
+                      "content": "A step-by-step local SEO framework built for installers and EPCs."
+                    },
+                    "V41YX": {
+                      "content": "7 min read"
+                    }
+                  }
+                },
+                {
+                  "id": "ycE0D",
+                  "type": "ref",
+                  "ref": "mUVg7",
+                  "name": "The Solar PPC Playbook for 2026",
+                  "width": "fill_container",
+                  "descendants": {
+                    "P0DdKW": {
+                      "fill": {
+                        "type": "image",
+                        "enabled": true,
+                        "url": "https://images.unsplash.com/photo-1774265537519-05c29a22bc32?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w4NDM0ODN8MHwxfHJhbmRvbXx8fHx8fHx8fDE3ODEzNzgwNTV8&ixlib=rb-4.1.0&q=80&w=1080",
+                        "mode": "fill"
+                      }
+                    },
+                    "rAtJt": {
+                      "content": "PAID ADS"
+                    },
+                    "FuMu5": {
+                      "content": "The Solar PPC Playbook for 2026"
+                    },
+                    "gCFLn": {
+                      "content": "Where to spend, what to bid, and how to keep cost-per-lead low."
+                    },
+                    "V41YX": {
+                      "content": "6 min read"
+                    }
+                  }
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "frame",
+          "id": "Cx9fQ",
+          "name": "FAQ Section",
+          "clip": true,
+          "width": "fill_container",
+          "fill": "$bg-light",
+          "gap": "$space-8",
+          "padding": 96,
+          "children": [
+            {
+              "type": "frame",
+              "id": "wPjpd",
+              "name": "Head",
+              "width": 380,
+              "layout": "vertical",
+              "gap": "$space-4",
+              "children": [
+                {
+                  "type": "rectangle",
+                  "cornerRadius": 2,
+                  "id": "u6u8P",
+                  "name": "Accent",
+                  "fill": "$solar-amber",
+                  "width": 44,
+                  "height": 3
+                },
+                {
+                  "type": "text",
+                  "id": "SVNwd",
+                  "name": "Eyebrow",
+                  "fill": "$solar-amber",
+                  "content": "FAQ",
+                  "fontFamily": "$font-primary",
+                  "fontSize": 14,
+                  "fontWeight": "600",
+                  "letterSpacing": 1.12
+                },
+                {
+                  "type": "text",
+                  "id": "uV5zg",
+                  "name": "Title",
+                  "fill": "$ink",
+                  "textGrowth": "fixed-width",
+                  "width": "fill_container",
+                  "content": "Questions, answered.",
+                  "lineHeight": 1.1,
+                  "fontFamily": "$font-primary",
+                  "fontSize": "$fs-h2",
+                  "fontWeight": "800",
+                  "letterSpacing": -0.8
+                },
+                {
+                  "type": "text",
+                  "id": "TjgM1",
+                  "name": "Body",
+                  "fill": "$ink-muted",
+                  "textGrowth": "fixed-width",
+                  "width": "fill_container",
+                  "content": "Still curious? Book a free audit and we'll walk through your exact growth plan.",
+                  "lineHeight": "$lh-body",
+                  "fontFamily": "$font-body",
+                  "fontSize": "$fs-body",
+                  "fontWeight": "normal"
+                },
+                {
+                  "type": "frame",
+                  "id": "Pj9jy",
+                  "name": "Btn Wrap",
+                  "padding": [
+                    8,
+                    0,
+                    0,
+                    0
+                  ],
+                  "children": [
+                    {
+                      "id": "qxbO8",
+                      "type": "ref",
+                      "ref": "eLu8y",
+                      "name": "Audit Btn",
+                      "descendants": {
+                        "ECpzF": {
+                          "content": "Book a Free Audit"
+                        }
+                      }
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "type": "frame",
+              "id": "L057X",
+              "name": "Accordion",
+              "width": "fill_container",
+              "layout": "vertical",
+              "children": [
+                {
+                  "id": "a9ApvK",
+                  "type": "ref",
+                  "ref": "HyQ0q",
+                  "name": "How do you generate exclusive solar leads?",
+                  "width": "fill_container",
+                  "descendants": {
+                    "Ho57a": {
+                      "content": "How do you generate exclusive solar leads?"
+                    },
+                    "xshML": {
+                      "icon": "chevron-down"
+                    },
+                    "n5prI": {
+                      "content": "We build solar-only campaigns that drive intent-based traffic and route every lead exclusively to your business — never shared or resold."
+                    }
+                  }
+                },
+                {
+                  "id": "XSrq5",
+                  "type": "ref",
+                  "ref": "HyQ0q",
+                  "name": "Do you work with residential and commercial solar?",
+                  "width": "fill_container",
+                  "descendants": {
+                    "Ho57a": {
+                      "content": "Do you work with residential and commercial solar?"
+                    },
+                    "xshML": {
+                      "icon": "plus"
+                    },
+                    "n5prI": {
+                      "enabled": false
+                    }
+                  }
+                },
+                {
+                  "id": "G4NHl",
+                  "type": "ref",
+                  "ref": "HyQ0q",
+                  "name": "Which regions do you serve?",
+                  "width": "fill_container",
+                  "descendants": {
+                    "Ho57a": {
+                      "content": "Which regions do you serve?"
+                    },
+                    "xshML": {
+                      "icon": "plus"
+                    },
+                    "n5prI": {
+                      "enabled": false
+                    }
+                  }
+                },
+                {
+                  "id": "dnwAP",
+                  "type": "ref",
+                  "ref": "HyQ0q",
+                  "name": "How soon will I see results?",
+                  "width": "fill_container",
+                  "descendants": {
+                    "Ho57a": {
+                      "content": "How soon will I see results?"
+                    },
+                    "xshML": {
+                      "icon": "plus"
+                    },
+                    "n5prI": {
+                      "enabled": false
+                    }
+                  }
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "DyIvw",
+          "type": "ref",
+          "ref": "Trxds",
+          "name": "CTA Band",
+          "width": "fill_container",
+          "descendants": {
+            "nDCpw": {
+              "content": "Ready to grow your solar business?"
+            },
+            "ztrgC/ECpzF": {
+              "content": "Get Your Free Audit"
+            }
+          }
+        },
+        {
+          "id": "o6hngI",
+          "type": "ref",
+          "ref": "Mvxiu",
+          "name": "Footer",
+          "width": "fill_container"
+        }
+      ]
+    },
+    {
+      "type": "note",
+      "id": "zaTiJ",
+      "x": 4760,
+      "y": 0,
+      "name": "Motion: MOTION SPEC — Landing Page",
+      "width": 380,
+      "height": 60,
+      "content": "MOTION SPEC — Landing Page\nFor the dev build (.pen is static). All timings ease-out; honor prefers-reduced-motion (disable transforms, keep opacity fades only)."
+    },
+    {
+      "type": "note",
+      "id": "W2Uxw",
+      "x": 4760,
+      "y": 84,
+      "name": "Motion: HERO",
+      "width": 380,
+      "height": 200,
+      "content": "HERO\n• Sun-glow: gentle 6s pulse (scale 1→1.04, opacity 0.9→1), infinite.\n• Panel grid: parallax on scroll, translateY ~ -40px at 0.15 rate.\n• Headline: words stagger-fade up on load, 60ms apart, 18px rise.\n• Green arrow: draws/sweeps up on load (stroke-dashoffset 0.9s)."
+    },
+    {
+      "type": "note",
+      "id": "sZyw0",
+      "x": 4760,
+      "y": 308,
+      "name": "Motion: SECTION REVEALS",
+      "width": 380,
+      "height": 200,
+      "content": "SECTION REVEALS\n• Each section fades up on scroll into view (opacity 0→1, translateY 24→0).\n• Cards within a row stagger 60ms between items.\n• Trigger at ~20% in viewport."
+    },
+    {
+      "type": "note",
+      "id": "HQT4i",
+      "x": 4760,
+      "y": 532,
+      "name": "Motion: TRUST BAR",
+      "width": 380,
+      "height": 200,
+      "content": "TRUST BAR\n• Logos run as a continuous horizontal marquee (loop seamlessly, ~30s/loop).\n• Pause on hover. No reveal-fade; it's always moving."
+    },
+    {
+      "type": "note",
+      "id": "y4Zry",
+      "x": 4760,
+      "y": 756,
+      "name": "Motion: BY THE NUMBERS",
+      "width": 380,
+      "height": 200,
+      "content": "BY THE NUMBERS\n• Stat numbers count up from 0 when scrolled into view (~1.2s, ease-out).\n• Amber underline wipes in left→right after the count finishes."
+    },
+    {
+      "type": "note",
+      "id": "ygere",
+      "x": 4760,
+      "y": 980,
+      "name": "Motion: BUTTONS & CARDS (hover)",
+      "width": 380,
+      "height": 220,
+      "content": "BUTTONS & CARDS (hover)\n• Cards: lift translateY -6px + shadow grows wider/softer, 200ms.\n• Buttons: lift + shadow-grow; primary CTA is magnetic (follows cursor within ~12px).\n• Inner highlight brightens slightly on press."
+    },
+    {
+      "type": "note",
+      "id": "ppMrh",
+      "x": 4760,
+      "y": 1224,
+      "name": "Motion: REDUCED MOTION",
+      "width": 380,
+      "height": 160,
+      "content": "REDUCED MOTION\n• prefers-reduced-motion: reduce → disable parallax, marquee, count-up, magnetic, and transforms.\n• Keep instant or short opacity fades only."
+    }
+  ],
+  "variables": {
+    "bg-light": {
+      "type": "color",
+      "value": "#F7F9FC"
+    },
+    "bg-muted": {
+      "type": "color",
+      "value": "#E8EDF3"
+    },
+    "border-subtle": {
+      "type": "color",
+      "value": "#D8E0EA"
+    },
+    "font-body": {
+      "type": "string",
+      "value": "Inter"
+    },
+    "font-primary": {
+      "type": "string",
+      "value": "Plus Jakarta Sans"
+    },
+    "fs-body": {
+      "type": "number",
+      "value": 17
+    },
+    "fs-h1": {
+      "type": "number",
+      "value": 56
+    },
+    "fs-h2": {
+      "type": "number",
+      "value": 40
+    },
+    "fs-h3": {
+      "type": "number",
+      "value": 24
+    },
+    "fs-small": {
+      "type": "number",
+      "value": 14
+    },
+    "growth-green": {
+      "type": "color",
+      "value": "#5BB430"
+    },
+    "ink": {
+      "type": "color",
+      "value": "#111827"
+    },
+    "ink-muted": {
+      "type": "color",
+      "value": "#5B6472"
+    },
+    "lh-body": {
+      "type": "number",
+      "value": 1.6
+    },
+    "lh-heading": {
+      "type": "number",
+      "value": 1.1
+    },
+    "navy-soft": {
+      "type": "color",
+      "value": "#1B4D8914"
+    },
+    "primary-navy": {
+      "type": "color",
+      "value": "#1B4D89"
+    },
+    "radius": {
+      "type": "number",
+      "value": 10
+    },
+    "radius-pill": {
+      "type": "number",
+      "value": 999
+    },
+    "solar-amber": {
+      "type": "color",
+      "value": "#F5A623"
+    },
+    "space-1": {
+      "type": "number",
+      "value": 4
+    },
+    "space-2": {
+      "type": "number",
+      "value": 8
+    },
+    "space-3": {
+      "type": "number",
+      "value": 16
+    },
+    "space-4": {
+      "type": "number",
+      "value": 24
+    },
+    "space-5": {
+      "type": "number",
+      "value": 32
+    },
+    "space-6": {
+      "type": "number",
+      "value": 48
+    },
+    "space-7": {
+      "type": "number",
+      "value": 64
+    },
+    "space-8": {
+      "type": "number",
+      "value": 96
+    },
+    "white": {
+      "type": "color",
+      "value": "#FFFFFF"
+    }
+  }
+}
